@@ -74,6 +74,9 @@ Access:
 | Bank of England industrial placements | https://www.bankofengland.co.uk/careers/future-talent/industrial-placements | UK | Public | Official 13-month 2027 undergraduate placement programme in London and Leeds (Data, Risk, Supervision, Economics); closes 23 Nov 2026 midday (~4,400 people) |
 | Kenvue student & graduate careers | https://jobs.kenvue.com/students-and-graduates | UK | Public | Official Kenvue hub for 12-month 2027 Reading student placements in marketing, commercial, digital marketing and consumer/shopper insights (June 2027–July 2028) |
 | Isio early careers | https://isio.teamtailor.com/jobs/8404446-2027-industrial-placement-employee-benefits-consulting-manchester | UK | Public | Official 13-month 2027 Employee Benefits Consulting industrial placement in Manchester (starts 28 Jun 2027; closes 16 Nov 2026 5pm; ~1,800 people) |
+| Cranswick careers | https://cranswick.plc.uk/careers/vacancies/marketing-year-in-industry-placement-2027 | UK | Public | Official 12-month 2027 marketing year-in-industry placement in Barnsley/Leeds (category, shopper insight and NPD; closes 7 Dec 2026; ~16,500 people) |
+| Nationwide industrial placements | https://nationwide-jobs.co.uk/industrial-placement | UK | Public | Official Nationwide 12-month industrial-placement hub including the Change IP in Swindon (starts Sep 2027; closes 4 Dec 2026) |
+| GSK Marketing Industrial Placement 2027 | https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/UK--London--New-Oxford-Street/Marketing-Industrial-Placement--2027_445786-1 | UK | Public | Official Workday listing for GSK's 12-month 2027 Marketing industrial placement at London HQ (starts June 2027; closes 9 Dec 2026) |
 
 ## Company career pages
 
