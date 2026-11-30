@@ -77,6 +77,9 @@ Access:
 | Cranswick careers | https://cranswick.plc.uk/careers/vacancies/marketing-year-in-industry-placement-2027 | UK | Public | Official 12-month 2027 marketing year-in-industry placement in Barnsley/Leeds (category, shopper insight and NPD; closes 7 Dec 2026; ~16,500 people) |
 | Nationwide industrial placements | https://nationwide-jobs.co.uk/industrial-placement | UK | Public | Official Nationwide 12-month industrial-placement hub including the Change IP in Swindon (starts Sep 2027; closes 4 Dec 2026) |
 | GSK Marketing Industrial Placement 2027 | https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/UK--London--New-Oxford-Street/Marketing-Industrial-Placement--2027_445786-1 | UK | Public | Official Workday listing for GSK's 12-month 2027 Marketing industrial placement at London HQ (starts June 2027; closes 9 Dec 2026) |
+| Beiersdorf UK careers | https://www.beiersdorf.com/career/jobs/04ef39fe0cb049d76997b46c02519d9e | UK | Public | Official 12-month NIVEA marketing intern (industrial placement) in Birmingham from August 2027 |
+| Müller industrial placements | https://careers.muller.co.uk/early-careers/industrial-placements-at-mueller | UK | Public | Official 13-month 2027 Müller sandwich-year hub (marketing/commercial streams; some 2027 marketing/category vacancies already filled) |
+| Mercedes-AMG F1 vacancies | https://www.mercedesamgf1.com/careers/vacancies | UK | Public | Official live vacancy board; 2027 business-support industrial placements (marketing operations, commercial strategy, e-commerce) close 8 Dec 2026 |
 
 ## Company career pages
 
