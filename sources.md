@@ -80,6 +80,9 @@ Access:
 | Beiersdorf UK careers | https://www.beiersdorf.com/career/jobs/04ef39fe0cb049d76997b46c02519d9e | UK | Public | Official 12-month NIVEA marketing intern (industrial placement) in Birmingham from August 2027 |
 | Müller industrial placements | https://careers.muller.co.uk/early-careers/industrial-placements-at-mueller | UK | Public | Official 13-month 2027 Müller sandwich-year hub (marketing/commercial streams; some 2027 marketing/category vacancies already filled) |
 | Mercedes-AMG F1 vacancies | https://www.mercedesamgf1.com/careers/vacancies | UK | Public | Official live vacancy board; 2027 business-support industrial placements (marketing operations, commercial strategy, e-commerce) close 8 Dec 2026 |
+| Honda Motor Europe undergraduate placements | https://jobs.honda.eu/job/Bracknell-Undergraduate-Motorcycles-Marketing-Content-Executive/1453524733/ | UK | Public | Official Honda Europe HO board with 2027 Bracknell undergraduate placements including motorcycles marketing content, branding & apparel, customer experience and distributor BD |
+| HP UK placement internships | https://hp.wd5.myworkdayjobs.com/en-US/EXTEU-AC-CareerSite/job/Placement-Year---Marketing-Intern-WSS_UNI4898 | UK | Public | Official HP Workday listing for the 13-month 2027 UK&I Commercial Marketing intern at Reading (July 2027–July 2028) |
+| Caterpillar UK placements | https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Commercial-Job-Site-Solutions---12-Month-Placement-Scheme_R0000407658-1 | UK | Public | Official Workday listing for the 12-month 2027 Commercial Job Site Solutions placement in Solihull (starts 5 Jul 2027; closes 4 Jan 2027) |
 
 ## Company career pages
 
