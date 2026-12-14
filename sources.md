@@ -83,6 +83,9 @@ Access:
 | Honda Motor Europe undergraduate placements | https://jobs.honda.eu/job/Bracknell-Undergraduate-Motorcycles-Marketing-Content-Executive/1453524733/ | UK | Public | Official Honda Europe HO board with 2027 Bracknell undergraduate placements including motorcycles marketing content, branding & apparel, customer experience and distributor BD |
 | HP UK placement internships | https://hp.wd5.myworkdayjobs.com/en-US/EXTEU-AC-CareerSite/job/Placement-Year---Marketing-Intern-WSS_UNI4898 | UK | Public | Official HP Workday listing for the 13-month 2027 UK&I Commercial Marketing intern at Reading (July 2027–July 2028) |
 | Caterpillar UK placements | https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Commercial-Job-Site-Solutions---12-Month-Placement-Scheme_R0000407658-1 | UK | Public | Official Workday listing for the 12-month 2027 Commercial Job Site Solutions placement in Solihull (starts 5 Jul 2027; closes 4 Jan 2027) |
+| Henkel UK Future Ready placements | https://www.henkel.co.uk/careers/find-your-job-apply/2279496-2279496 | UK | Public | Official Henkel UK Future Ready 12-month 2027/28 placement year in Hemel Hempstead (marketing live; graphic design & digital content also listed) |
+| Haleon Consumer Relations industrial placement | https://careers.haleon.com/careers/job/563705892697072 | UK | Public | Official Haleon 12-month 2027 Consumer Relations industrial placement in London Bankside (starts 28 Jun 2027; closes 8 Jan 2027) |
+| MBDA commercial placements | https://higherin.com/jobs/44792/mbda/commercial-placement-2027 | UK | Public | Higherin listing for MBDA’s 12-month 2027 commercial sandwich placement in Stevenage (closes 4 Jan 2027; ~15,000 people) |
 
 ## Company career pages
 

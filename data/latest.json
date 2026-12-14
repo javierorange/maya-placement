@@ -1,67 +1,67 @@
 {
-  "generated_at": "2026-12-07T09:09:26Z",
-  "week_of": "2026-12-07",
+  "generated_at": "2026-12-14T09:06:37Z",
+  "week_of": "2026-12-14",
   "candidate": "Maya",
   "is_example": false,
   "summary": {
-    "new_offers": 8,
-    "new_offers_all": 8,
-    "new_offers_midsize": 2,
+    "new_offers": 7,
+    "new_offers_all": 7,
+    "new_offers_midsize": 1,
     "new_sources": 3,
-    "dropped": 28,
-    "dropped_note": "All-companies list: no employee cap; ranked 12-month UK marketing, commercial and strategy first (top 20). Under-20k list: dropped group/parent headcount above 20,000 (Mercedes-Benz Group/F1, GSK, Honda, HP, Toyota, TUI, Aon, Mondel\u0113z, Carlsberg, Panasonic, Caterpillar, Kenvue, LVMH). Closed since last week: Nationwide Marketing & Communications and Change IPs (4 Dec); HPE Networking business development (1 Dec); Isio Belfast actuarial/consulting (4 Dec 5pm); Softcat commercial, sales and business-operations IPs (30 Nov). Aon marketing/comms closes today (7 Dec). Mercedes-AMG F1 business-support IPs close tomorrow (8 Dec). GSK London marketing closes 9 Dec. Beiersdorf NIVEA intern and Cranswick marketing year-in-industry pages returned HTTP 404. Caterpillar careers.caterpillar.com returned HTTP 403 so the Workday vacancy is published instead. Grant Thornton Workday listings returned HTTP 429; public grantthornton.co.uk pages used where they return 200. PA London Delivery vacancy URL now 301. J&J careers.jnj.com marketing placement returned HTTP 403 to bots so it is not published as Open listing. Kenvue Workday listings intermittently returned HTTP 429 so they are not published this week. 6-month LVMH/Danone/Nestl\u00e9 stages ranked below 12-month UK marketing. MyFuture stays Maya-manual.",
+    "dropped": 33,
+    "dropped_note": "All-companies list: no employee cap; ranked 12-month UK marketing, commercial and strategy first (top 20). Under-20k list: dropped group/parent headcount above 20,000 (Henkel, Haleon, Honda, Toyota, TUI, Panasonic, Mondelēz, HPE, LVMH). Closed since last week: Mercedes-AMG F1 business-support IPs (8 Dec, vacancy pages now 404); GSK London marketing (9 Dec); Aon marketing/comms (7 Dec, page 404); Carlsberg Britvic commercial (11 Dec); Church & Dwight e-commerce, consumer-engagement and supply-planning (11 Dec); Kia UK 2027–28 HireHive placements no longer listed. Grant Thornton Commercial Audit Birmingham and several other GT 2027 pages now HTTP 404 (Reading private-capital still live). Sophos Field Marketing Ashby URL HTTP 404. PA London Delivery / Strategy & Economics / Operations vacancy URLs HTTP 301. St. James’s Place marketing business-analyst listing HTTP 403 to bots so it is not published as Open listing. Louis Vuitton London client-development intern HTTP 404. Danone paediatric nutrition March 2027, Guerlain Europe operational marketing and Moët Hennessy consumer-insights pages HTTP 404. TUI individual vacancy URLs now redirect to the careers homepage, so the official 2027 placements hub is published instead. HP and Caterpillar Workday listings returned HTTP 429 in the batch link check so they are not published as Open listing this week. 6-month LVMH stages ranked below 12-month UK marketing. MyFuture stays Maya-manual.",
     "maya_check": [
       {
         "name": "MyFuture",
         "url": "https://www.bath.ac.uk/campaigns/myfuture/",
-        "note": "Bath vacancy board \u2014 Maya must log in herself",
+        "note": "Bath vacancy board — Maya must log in herself",
         "link": {
           "status": "ok",
           "http_status": 200,
           "final_url": "https://www.bath.ac.uk/campaigns/myfuture/",
-          "checked_at": "2026-12-07T09:09:16Z"
+          "checked_at": "2026-12-14T09:06:37Z"
         }
       }
     ]
   },
   "sources_added": [
     {
-      "name": "Honda Motor Europe undergraduate placements",
-      "url": "https://jobs.honda.eu/job/Bracknell-Undergraduate-Motorcycles-Marketing-Content-Executive/1453524733/",
+      "name": "Henkel UK Future Ready placements",
+      "url": "https://www.henkel.co.uk/careers/find-your-job-apply/2279496-2279496",
       "region": "UK",
       "access": "Public",
-      "why": "Official Honda Europe HO board with 2027 Bracknell undergraduate placements including motorcycles marketing content, branding & apparel, customer experience and distributor BD",
+      "why": "Official Henkel UK Future Ready 12-month 2027/28 placement year in Hemel Hempstead (marketing live; graphic design & digital content also listed)",
       "link": {
         "status": "ok",
         "http_status": 200,
-        "final_url": "https://jobs.honda.eu/job/Bracknell-Undergraduate-Motorcycles-Marketing-Content-Executive/1453524733/",
-        "checked_at": "2026-12-07T09:08:57Z"
+        "final_url": "https://www.henkel.co.uk/careers/find-your-job-apply/2279496-2279496",
+        "checked_at": "2026-12-14T09:06:21Z"
       }
     },
     {
-      "name": "HP UK placement internships",
-      "url": "https://hp.wd5.myworkdayjobs.com/en-US/EXTEU-AC-CareerSite/job/Placement-Year---Marketing-Intern-WSS_UNI4898",
+      "name": "Haleon Consumer Relations industrial placement",
+      "url": "https://careers.haleon.com/careers/job/563705892697072",
       "region": "UK",
       "access": "Public",
-      "why": "Official HP Workday listing for the 13-month 2027 UK&I Commercial Marketing intern at Reading (July 2027\u2013July 2028)",
+      "why": "Official Haleon 12-month 2027 Consumer Relations industrial placement in London Bankside (starts 28 Jun 2027; closes 8 Jan 2027)",
       "link": {
         "status": "ok",
         "http_status": 200,
-        "final_url": "https://hp.wd5.myworkdayjobs.com/en-US/EXTEU-AC-CareerSite/job/Placement-Year---Marketing-Intern-WSS_UNI4898",
-        "checked_at": "2026-12-07T09:08:58Z"
+        "final_url": "https://careers.haleon.com/careers/job/563705892697072",
+        "checked_at": "2026-12-14T09:06:21Z"
       }
     },
     {
-      "name": "Caterpillar UK placements",
-      "url": "https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Commercial-Job-Site-Solutions---12-Month-Placement-Scheme_R0000407658-1",
+      "name": "MBDA commercial placements",
+      "url": "https://higherin.com/jobs/44792/mbda/commercial-placement-2027",
       "region": "UK",
       "access": "Public",
-      "why": "Official Workday listing for the 12-month 2027 Commercial Job Site Solutions placement in Solihull (starts 5 Jul 2027; closes 4 Jan 2027)",
+      "why": "Higherin listing for MBDA’s 12-month 2027 commercial sandwich placement in Stevenage (closes 4 Jan 2027; ~15,000 people)",
       "link": {
         "status": "ok",
         "http_status": 200,
-        "final_url": "https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Commercial-Job-Site-Solutions---12-Month-Placement-Scheme_R0000407658-1",
-        "checked_at": "2026-12-07T09:09:05Z"
+        "final_url": "https://higherin.com/jobs/44792/mbda/commercial-placement-2027",
+        "checked_at": "2026-12-14T09:06:32Z"
       }
     }
   ],
@@ -69,49 +69,49 @@
     "all": {
       "id": "all",
       "title": "All companies",
-      "blurb": "No employee cap. Ranked top 20 this week \u2014 12-month UK/Ireland marketing, consulting and commercial roles first.",
+      "blurb": "No employee cap. Ranked top 20 this week — 12-month UK/Ireland marketing, consulting and commercial roles first.",
       "employee_cap": null,
       "offers": [
         {
-          "title": "Marketing Operations Industrial Placement",
-          "company": "Mercedes-AMG PETRONAS F1 Team",
-          "location": "Brackley, UK",
+          "title": "Future Ready Placement Year - Marketing",
+          "company": "Henkel",
+          "location": "Hemel Hempstead, UK",
           "duration": "12 months",
-          "start": "2027-06",
-          "deadline": "2026-12-08",
+          "start": "2027-07",
+          "deadline": "unknown (open while listed)",
           "function": "Marketing",
-          "why": "12-month marketing-operations IP from late June 2027: toolkits, events/hospitality, asset logistics and race-week support at the Brackley factory; business/marketing/events background; closes 23:59 on 8 Dec 2026.",
-          "url": "https://www.mercedesamgf1.com/careers/vacancies/902",
-          "source": "Mercedes-AMG F1 industrial placements",
-          "first_seen": "2026-11-30",
+          "why": "NEW 12-month Future Ready marketing IP from July 2027: brand and trade marketing, consumer insights, product launches and campaign performance at Henkel UK (Schwarzkopf, Pritt, Loctite). Henkel group well over 20,000 people.",
+          "url": "https://www.henkel.co.uk/careers/find-your-job-apply/2279496-2279496",
+          "source": "Henkel UK Future Ready placements",
+          "first_seen": "2026-12-14",
           "employee_cap": "over_20k",
           "region": "UK",
           "link": {
             "status": "ok",
             "http_status": 200,
-            "final_url": "https://www.mercedesamgf1.com/careers/vacancies/902",
-            "checked_at": "2026-12-07T09:08:57Z"
+            "final_url": "https://www.henkel.co.uk/careers/find-your-job-apply/2279496-2279496",
+            "checked_at": "2026-12-14T09:06:21Z"
           }
         },
         {
-          "title": "Marketing Industrial Placement, 2027",
-          "company": "GSK",
+          "title": "Consumer Relations Industrial Placement",
+          "company": "Haleon",
           "location": "London, UK",
           "duration": "12 months",
-          "start": "2027-06",
-          "deadline": "2026-12-09",
+          "start": "2027-06-28",
+          "deadline": "2027-01-08",
           "function": "Marketing",
-          "why": "12-month marketing IP at GSK HQ from June 2027: global specialty-brand marketing and ViiV UK marketing streams; \u00a328,900 plus bonus; penultimate-year students at a UK/ROI university; closes 9 Dec 2026 (may close earlier).",
-          "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/UK--London--New-Oxford-Street/Marketing-Industrial-Placement--2027_445786-1",
-          "source": "GSK internships and placements",
-          "first_seen": "2026-11-23",
+          "why": "NEW 12-month Global Consumer Relations IP at Haleon Bankside from 28 Jun 2027: voice-of-consumer insights, consumer-care service improvements and reporting; £30,128; 2nd-year students; closes 8 Jan 2027. Haleon group over 20,000 people.",
+          "url": "https://careers.haleon.com/careers/job/563705892697072",
+          "source": "Haleon industrial placements",
+          "first_seen": "2026-12-14",
           "employee_cap": "over_20k",
           "region": "UK",
           "link": {
             "status": "ok",
             "http_status": 200,
-            "final_url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/UK--London--New-Oxford-Street/Marketing-Industrial-Placement--2027_445786-1",
-            "checked_at": "2026-12-07T09:08:57Z"
+            "final_url": "https://careers.haleon.com/careers/job/563705892697072",
+            "checked_at": "2026-12-14T09:06:21Z"
           }
         },
         {
@@ -122,7 +122,7 @@
           "start": "2027",
           "deadline": "2027-02-02",
           "function": "Marketing",
-          "why": "NEW Honda Europe motorcycles marketing IP in Bracknell: TikTok filming/editing, community management, campaign pages and agency briefs; marketing/digital/comms degree; closes 2 Feb 2027. Honda group well over 20,000 people.",
+          "why": "Honda Europe motorcycles marketing IP in Bracknell: TikTok filming/editing, community management, campaign pages and agency briefs; marketing/digital/comms degree; closes 2 Feb 2027. Honda group well over 20,000 people.",
           "url": "https://jobs.honda.eu/job/Bracknell-Undergraduate-Motorcycles-Marketing-Content-Executive/1453524733/",
           "source": "Honda Motor Europe undergraduate placements",
           "first_seen": "2026-12-07",
@@ -132,49 +132,7 @@
             "status": "ok",
             "http_status": 200,
             "final_url": "https://jobs.honda.eu/job/Bracknell-Undergraduate-Motorcycles-Marketing-Content-Executive/1453524733/",
-            "checked_at": "2026-12-07T09:08:57Z"
-          }
-        },
-        {
-          "title": "Undergraduate - Branding & Apparel",
-          "company": "Honda Motor Europe",
-          "location": "Bracknell, UK",
-          "duration": "unknown (placement-type)",
-          "start": "2027",
-          "deadline": "unknown (applications open)",
-          "function": "Marketing",
-          "why": "NEW Honda Europe branding/apparel IP in Bracknell: collection launches, dealer branding, merchandising guidelines and brand activations across European markets; marketing/business/brand-management degree.",
-          "url": "https://jobs.honda.eu/job/Bracknell-Undergraduate-Branding-&-Apparel/1453524833/",
-          "source": "Honda Motor Europe undergraduate placements",
-          "first_seen": "2026-12-07",
-          "employee_cap": "over_20k",
-          "region": "UK",
-          "link": {
-            "status": "ok",
-            "http_status": 200,
-            "final_url": "https://jobs.honda.eu/job/Bracknell-Undergraduate-Branding-&-Apparel/1453524833/",
-            "checked_at": "2026-12-07T09:08:58Z"
-          }
-        },
-        {
-          "title": "Placement Year - UK&I Commercial Marketing Intern",
-          "company": "HP",
-          "location": "Reading, UK",
-          "duration": "13 months",
-          "start": "2027-07",
-          "deadline": "unknown (applications open)",
-          "function": "Marketing",
-          "why": "NEW 13-month UK&I commercial-marketing IP from July 2027 to July 2028: Future of Work campaigns, sales enablement, social and customer events at Reading HQ; marketing/comms/business degree with a placement year. HP Inc. well over 20,000 people.",
-          "url": "https://hp.wd5.myworkdayjobs.com/en-US/EXTEU-AC-CareerSite/job/Placement-Year---Marketing-Intern-WSS_UNI4898",
-          "source": "HP UK placement internships",
-          "first_seen": "2026-12-07",
-          "employee_cap": "over_20k",
-          "region": "UK",
-          "link": {
-            "status": "ok",
-            "http_status": 200,
-            "final_url": "https://hp.wd5.myworkdayjobs.com/en-US/EXTEU-AC-CareerSite/job/Placement-Year---Marketing-Intern-WSS_UNI4898",
-            "checked_at": "2026-12-07T09:08:58Z"
+            "checked_at": "2026-12-14T09:06:21Z"
           }
         },
         {
@@ -185,7 +143,7 @@
           "start": "2027",
           "deadline": "2026-12-18",
           "function": "Marketing",
-          "why": "12-month digital/brand marketing IP at Toyota GB Eco-HQ: content, campaigns, digital platforms and customer journeys; marketing/business degree with a year in industry; from \u00a325,500 plus \u00a31k relocation; closes 18 Dec 2026.",
+          "why": "12-month digital/brand marketing IP at Toyota GB Eco-HQ: content, campaigns, digital platforms and customer journeys; marketing/business degree with a year in industry; from £25,500 plus £1k relocation; closes 18 Dec 2026.",
           "url": "https://www.jobtrain.co.uk/Toyota/Job/JobDetail?JobId=464",
           "source": "Toyota GB careers",
           "first_seen": "2026-11-16",
@@ -195,19 +153,19 @@
             "status": "ok",
             "http_status": 200,
             "final_url": "https://www.jobtrain.co.uk/Toyota/Job/JobDetail?JobId=464",
-            "checked_at": "2026-12-07T09:08:59Z"
+            "checked_at": "2026-12-14T09:06:22Z"
           }
         },
         {
-          "title": "2027 Marketing & Merchandising Placement Scheme",
+          "title": "2027 Placement Opportunities (Merchandising, Business & Commercial)",
           "company": "TUI",
-          "location": "Luton, UK",
+          "location": "Luton / Surbiton, UK",
           "duration": "12 months",
           "start": "2027",
           "deadline": "2026-12-23",
           "function": "Marketing",
-          "why": "12-month digital merchandising/promotions IP in Luton: on-site campaigns for tui.co.uk, trading analysis and promotional execution; penultimate year; \u00a324,600; closes 23 Dec 2026.",
-          "url": "https://careers.tuigroup.com/en/job/luton/2027-marketing-and-merchandising-placement-scheme/2937/46646795904",
+          "why": "Official 2027 TUI UK&I placement hub still live: merchandising & promotions in Luton, business & commercial (yield/planning) in Luton, and Crystal Ski commercial in Surbiton; penultimate year; £24,600; closes 23 Dec 2026. Individual vacancy URLs now redirect to the careers homepage.",
+          "url": "https://careers.tuigroup.com/en/placements",
           "source": "TUI Placements UK & I",
           "first_seen": "2026-11-09",
           "employee_cap": "over_20k",
@@ -215,71 +173,71 @@
           "link": {
             "status": "ok",
             "http_status": 200,
-            "final_url": "https://careers.tuigroup.com/en",
-            "checked_at": "2026-12-07T09:09:00Z"
+            "final_url": "https://careers.tuigroup.com/en/placements",
+            "checked_at": "2026-12-14T09:06:23Z"
           }
         },
         {
-          "title": "Commercial Strategy Industrial Placement",
-          "company": "Mercedes-AMG PETRONAS F1 Team",
-          "location": "Brackley, UK",
+          "title": "Undergraduate - Branding & Apparel",
+          "company": "Honda Motor Europe",
+          "location": "Bracknell, UK",
+          "duration": "unknown (placement-type)",
+          "start": "2027",
+          "deadline": "unknown (applications open)",
+          "function": "Marketing",
+          "why": "Honda Europe branding/apparel IP in Bracknell: collection launches, dealer branding, merchandising guidelines and brand activations across European markets; marketing/business/brand-management degree.",
+          "url": "https://jobs.honda.eu/job/Bracknell-Undergraduate-Branding-&-Apparel/1453524833/",
+          "source": "Honda Motor Europe undergraduate placements",
+          "first_seen": "2026-12-07",
+          "employee_cap": "over_20k",
+          "region": "UK",
+          "link": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://jobs.honda.eu/job/Bracknell-Undergraduate-Branding-&-Apparel/1453524833/",
+            "checked_at": "2026-12-14T09:06:23Z"
+          }
+        },
+        {
+          "title": "Social Impact Industrial Placement",
+          "company": "Haleon",
+          "location": "London, UK",
           "duration": "12 months",
-          "start": "2027-06",
-          "deadline": "2026-12-08",
+          "start": "2027-06-28",
+          "deadline": "2027-01-08",
           "function": "Strategy",
-          "why": "12-month commercial-strategy IP from late June 2027: sponsorship targeting, competitor benchmarking and new-revenue projects across partnerships, merch and e-commerce; closes 23:59 on 8 Dec 2026.",
-          "url": "https://www.mercedesamgf1.com/careers/vacancies/899",
-          "source": "Mercedes-AMG F1 industrial placements",
-          "first_seen": "2026-11-30",
+          "why": "NEW 12-month Health Inclusivity & Sustainability IP at Haleon Bankside from 28 Jun 2027: social-impact reporting, community investment, thought leadership and employee engagement; £30,128; international studies/economics useful; closes 8 Jan 2027.",
+          "url": "https://careers.haleon.com/careers/job/563705892697146",
+          "source": "Haleon industrial placements",
+          "first_seen": "2026-12-14",
           "employee_cap": "over_20k",
           "region": "UK",
           "link": {
             "status": "ok",
             "http_status": 200,
-            "final_url": "https://www.mercedesamgf1.com/careers/vacancies/899",
-            "checked_at": "2026-12-07T09:09:00Z"
+            "final_url": "https://careers.haleon.com/careers/job/563705892697146",
+            "checked_at": "2026-12-14T09:06:24Z"
           }
         },
         {
-          "title": "2027 Business & Commercial Placement Scheme",
-          "company": "TUI",
-          "location": "Luton, UK",
+          "title": "Undergraduate - European Connectivity Solutions",
+          "company": "Honda Motor Europe",
+          "location": "Bracknell, UK",
           "duration": "12 months",
-          "start": "2027",
-          "deadline": "2026-12-23",
+          "start": "2027-07",
+          "deadline": "unknown (applications open)",
           "function": "Commercial / GTM",
-          "why": "12-month yield or planning/product commercial IP in Luton: holiday pricing, competitor monitoring and destination portfolios; penultimate year; \u00a324,600; closes 23 Dec 2026.",
-          "url": "https://careers.tuigroup.com/en/job/luton/2027-business-and-commercial-placement-scheme/2937/46643036224",
-          "source": "TUI Placements UK & I",
-          "first_seen": "2026-11-09",
+          "why": "NEW 12-month Honda Europe Digital & Data IP from July 2027: connected-product customer experience, competitor/market monitoring, GC5.0 readiness and subscription reporting; marketing/business/digital-transformation degree.",
+          "url": "https://jobs.honda.eu/job/Bracknell-Undergraduate-European-Connectivity-Solutions/1454596433/",
+          "source": "Honda Motor Europe undergraduate placements",
+          "first_seen": "2026-12-14",
           "employee_cap": "over_20k",
           "region": "UK",
           "link": {
             "status": "ok",
             "http_status": 200,
-            "final_url": "https://careers.tuigroup.com/en/job/luton/2027-business-and-commercial-placement-scheme/2937/46643036224",
-            "checked_at": "2026-12-07T09:09:00Z"
-          }
-        },
-        {
-          "title": "2027 - Product Marketing Student Placement",
-          "company": "Toyota GB",
-          "location": "Burgh Heath / Epsom, UK",
-          "duration": "12 months",
-          "start": "2027",
-          "deadline": "2026-12-18",
-          "function": "Marketing",
-          "why": "12-month product-marketing IP at Toyota/Lexus UK: positioning, pricing and consumer offers; marketing/business degree with a year in industry; from \u00a325,500; closes 18 Dec 2026.",
-          "url": "https://www.jobtrain.co.uk/Toyota/Job/JobDetail?JobId=467",
-          "source": "Toyota GB careers",
-          "first_seen": "2026-11-16",
-          "employee_cap": "over_20k",
-          "region": "UK",
-          "link": {
-            "status": "ok",
-            "http_status": 200,
-            "final_url": "https://www.jobtrain.co.uk/Toyota/Job/JobDetail?JobId=467",
-            "checked_at": "2026-12-07T09:09:00Z"
+            "final_url": "https://jobs.honda.eu/job/Bracknell-Undergraduate-European-Connectivity-Solutions/1454596433/",
+            "checked_at": "2026-12-14T09:06:24Z"
           }
         },
         {
@@ -290,7 +248,7 @@
           "start": "2027-07",
           "deadline": "2027-01-15",
           "function": "Marketing",
-          "why": "NEW 13-month AV & communications marketing/commercial IP from July 2027: promotions, retailer web content, market-data packs and stock planning; \u00a326,600; course with an integrated placement year; closes 15 Jan 2027.",
+          "why": "13-month AV & communications marketing/commercial IP from July 2027: promotions, retailer web content, market-data packs and stock planning; £26,600; course with an integrated placement year; closes 15 Jan 2027.",
           "url": "https://higherin.com/jobs/47200/panasonic/business-management-and-marketing-assistant-placement-2027-audio-video-communications-13-months",
           "source": "Higherin (formerly RateMyPlacement)",
           "first_seen": "2026-12-07",
@@ -300,70 +258,49 @@
             "status": "ok",
             "http_status": 200,
             "final_url": "https://higherin.com/jobs/47200/panasonic/business-management-and-marketing-assistant-placement-2027-audio-video-communications-13-months",
-            "checked_at": "2026-12-07T09:09:02Z"
+            "checked_at": "2026-12-14T09:06:25Z"
           }
         },
         {
-          "title": "Aon Industrial Placement Programme 2027 - Marketing and Communications",
-          "company": "Aon",
-          "location": "London, UK",
-          "duration": "12 months",
-          "start": "2027-09-01",
-          "deadline": "2026-12-07",
-          "function": "Marketing",
-          "why": "12-month marketing/comms IP from 1 Sep 2027: campaigns, brand, events, internal comms and media relations; 2:1 any degree (marketing/business useful); closes 7 Dec 2026.",
-          "url": "https://jobs.aon.com/jobs/107792?lang=en-us",
-          "source": "Aon UK internships",
-          "first_seen": "2026-10-26",
-          "employee_cap": "over_20k",
-          "region": "UK",
-          "link": {
-            "status": "ok",
-            "http_status": 200,
-            "final_url": "https://jobs.aon.com/jobs/107792?lang=en-us",
-            "checked_at": "2026-12-07T09:09:02Z"
-          }
-        },
-        {
-          "title": "Marketing Placement (Taste The Future)",
-          "company": "Mondel\u0113z International",
-          "location": "Uxbridge, UK",
+          "title": "2027 - Product Marketing Student Placement",
+          "company": "Toyota GB",
+          "location": "Burgh Heath / Epsom, UK",
           "duration": "12 months",
           "start": "2027",
-          "deadline": "mid-December 2026",
+          "deadline": "2026-12-18",
           "function": "Marketing",
-          "why": "12-month Cadbury House brand-marketing internship: IMC, pack/innovation launches, commercial KPIs and \u00a325,000; business/marketing 2:2; assessment centre in Bournville Feb 2027; closes mid-December 2026.",
-          "url": "https://higherin.com/jobs/44496/mondelez/marketing-placement",
-          "source": "Higherin (formerly RateMyPlacement)",
-          "first_seen": "2026-09-21",
+          "why": "12-month product-marketing IP at Toyota/Lexus UK: positioning, pricing and consumer offers; marketing/business degree with a year in industry; from £25,500; closes 18 Dec 2026.",
+          "url": "https://www.jobtrain.co.uk/Toyota/Job/JobDetail?JobId=467",
+          "source": "Toyota GB careers",
+          "first_seen": "2026-11-16",
           "employee_cap": "over_20k",
           "region": "UK",
           "link": {
             "status": "ok",
             "http_status": 200,
-            "final_url": "https://higherin.com/jobs/44496/mondelez/marketing-placement",
-            "checked_at": "2026-12-07T09:09:02Z"
+            "final_url": "https://www.jobtrain.co.uk/Toyota/Job/JobDetail?JobId=467",
+            "checked_at": "2026-12-14T09:06:25Z"
           }
         },
         {
-          "title": "Client Development & Events Intern",
-          "company": "Louis Vuitton (LVMH)",
+          "title": "Procurement Industrial Placement Student",
+          "company": "Haleon",
           "location": "London, UK",
           "duration": "12 months",
-          "start": "unknown (placement-type)",
-          "deadline": "unknown (applications open)",
+          "start": "2027-06-28",
+          "deadline": "2027-01-08",
           "function": "Commercial / GTM",
-          "why": "12-month Louis Vuitton London client-development and events placement: guest lists, event recaps, CRM/merch reporting and boutique logistics; business/events/marketing degree; UK work rights required (no sponsorship).",
-          "url": "https://www.lvmh.com/en/join-us/our-job-offers/LVM34736",
-          "source": "LVMH job offers",
-          "first_seen": "2026-11-30",
+          "why": "NEW 12-month procurement IP at Haleon Bankside from 28 Jun 2027: category strategies, supplier negotiations, spend analysis and cross-functional commercial projects; £30,128; business/supply-chain degrees useful; closes 8 Jan 2027.",
+          "url": "https://careers.haleon.com/careers/job/563705892697071",
+          "source": "Haleon industrial placements",
+          "first_seen": "2026-12-14",
           "employee_cap": "over_20k",
           "region": "UK",
           "link": {
             "status": "ok",
             "http_status": 200,
-            "final_url": "https://www.lvmh.com/en/join-us/our-job-offers/LVM34736",
-            "checked_at": "2026-12-07T09:09:03Z"
+            "final_url": "https://careers.haleon.com/careers/job/563705892697071",
+            "checked_at": "2026-12-14T09:06:26Z"
           }
         },
         {
@@ -374,7 +311,7 @@
           "start": "2027",
           "deadline": "unknown (applications open)",
           "function": "Commercial / GTM",
-          "why": "NEW Honda Europe customer-experience IP in Bracknell: dealer-network CX reporting, European events and improvement projects across 17 markets; business/marketing/CX degree.",
+          "why": "Honda Europe customer-experience IP in Bracknell: dealer-network CX reporting, European events and improvement projects across 17 markets; business/marketing/CX degree.",
           "url": "https://jobs.honda.eu/job/Bracknell-Undergraduate-Business-Management-Customer-Experience/1453524333/",
           "source": "Honda Motor Europe undergraduate placements",
           "first_seen": "2026-12-07",
@@ -384,49 +321,49 @@
             "status": "ok",
             "http_status": 200,
             "final_url": "https://jobs.honda.eu/job/Bracknell-Undergraduate-Business-Management-Customer-Experience/1453524333/",
-            "checked_at": "2026-12-07T09:09:03Z"
+            "checked_at": "2026-12-14T09:06:26Z"
           }
         },
         {
-          "title": "Commercial Industrial Placement",
-          "company": "Carlsberg Britvic",
-          "location": "Hemel Hempstead, UK",
+          "title": "Marketing Placement (Taste The Future)",
+          "company": "Mondelēz International",
+          "location": "Uxbridge, UK",
           "duration": "12 months",
-          "start": "2027-07-26",
-          "deadline": "2026-12-11",
-          "function": "Commercial / GTM",
-          "why": "12-month FMCG commercial IP from 26 Jul 2027: on-trade/off-trade account teams, retailer plans and performance analysis; business/marketing/economics; \u00a325,000; closes 11 Dec 2026.",
-          "url": "https://careers.carlsberg.com/CarlsbergMarstons/job/Hemel-Hempstead-Commercial-Industrial-Placement/1449099933/",
-          "source": "Carlsberg Britvic careers",
-          "first_seen": "2026-10-26",
+          "start": "2027",
+          "deadline": "mid-December 2026",
+          "function": "Marketing",
+          "why": "12-month Cadbury House brand-marketing internship: IMC, pack/innovation launches, commercial KPIs and £25,000; business/marketing 2:2; assessment centre in Bournville Feb 2027; closes mid-December 2026.",
+          "url": "https://higherin.com/jobs/44496/mondelez/marketing-placement",
+          "source": "Higherin (formerly RateMyPlacement)",
+          "first_seen": "2026-09-21",
           "employee_cap": "over_20k",
           "region": "UK",
           "link": {
             "status": "ok",
             "http_status": 200,
-            "final_url": "https://careers.carlsberg.com/CarlsbergMarstons/job/Hemel-Hempstead-Commercial-Industrial-Placement/1449099933/",
-            "checked_at": "2026-12-07T09:09:04Z"
+            "final_url": "https://higherin.com/jobs/44496/mondelez/marketing-placement",
+            "checked_at": "2026-12-14T09:06:27Z"
           }
         },
         {
-          "title": "E-Commerce Industrial Placement",
-          "company": "Mercedes-AMG PETRONAS F1 Team",
-          "location": "Brackley, UK",
+          "title": "2027 - Press Student Placement",
+          "company": "Toyota GB",
+          "location": "Burgh Heath / Epsom, UK",
           "duration": "12 months",
-          "start": "2027-06",
-          "deadline": "2026-12-08",
-          "function": "Commercial / GTM",
-          "why": "12-month e-commerce IP from late June 2027: website trading, digital merchandising, campaign reporting and fan journeys; closes 23:59 on 8 Dec 2026.",
-          "url": "https://www.mercedesamgf1.com/careers/vacancies/900",
-          "source": "Mercedes-AMG F1 industrial placements",
-          "first_seen": "2026-11-30",
+          "start": "2027",
+          "deadline": "2026-12-18",
+          "function": "Marketing",
+          "why": "12-month press/PR IP at Toyota GB Eco-HQ; marketing/business/comms degree with a year in industry; from £25,500; closes 18 Dec 2026.",
+          "url": "https://www.jobtrain.co.uk/Toyota/Job/JobDetail?JobId=465",
+          "source": "Toyota GB careers",
+          "first_seen": "2026-11-16",
           "employee_cap": "over_20k",
           "region": "UK",
           "link": {
             "status": "ok",
             "http_status": 200,
-            "final_url": "https://www.mercedesamgf1.com/careers/vacancies/900",
-            "checked_at": "2026-12-07T09:09:04Z"
+            "final_url": "https://www.jobtrain.co.uk/Toyota/Job/JobDetail?JobId=465",
+            "checked_at": "2026-12-14T09:06:27Z"
           }
         },
         {
@@ -437,7 +374,7 @@
           "start": "2027",
           "deadline": "unknown (applications open)",
           "function": "Commercial / GTM",
-          "why": "NEW Honda Europe distributor-BD IP in Bracknell: European sales reporting, stock/export operations, competitor price monitoring and distributor events; international business/economics/finance degree.",
+          "why": "Honda Europe distributor-BD IP in Bracknell: European sales reporting, stock/export operations, competitor price monitoring and distributor events; international business/economics/finance degree.",
           "url": "https://jobs.honda.eu/job/Bracknell-Undergraduate-Distributor-Business-Development-Management/1453525233/",
           "source": "Honda Motor Europe undergraduate placements",
           "first_seen": "2026-12-07",
@@ -447,28 +384,28 @@
             "status": "ok",
             "http_status": 200,
             "final_url": "https://jobs.honda.eu/job/Bracknell-Undergraduate-Distributor-Business-Development-Management/1453525233/",
-            "checked_at": "2026-12-07T09:09:04Z"
+            "checked_at": "2026-12-14T09:06:28Z"
           }
         },
         {
-          "title": "Commercial Job Site Solutions - 12 Month Placement Scheme",
-          "company": "Caterpillar",
-          "location": "Solihull, UK",
+          "title": "2027 - Business Student Placement",
+          "company": "Toyota GB",
+          "location": "Burgh Heath / Epsom, UK",
           "duration": "12 months",
-          "start": "2027-07-05",
-          "deadline": "2027-01-04",
+          "start": "2027",
+          "deadline": "2026-12-18",
           "function": "Commercial / GTM",
-          "why": "NEW 12-month EMEA commercial IP from 5 Jul 2027: sales/marketing plans, proposals, Salesforce pipeline and dealer meetings; penultimate year, 2:2 in marketing/finance/economics/IT/engineering; \u00a326,000; closes 4 Jan 2027.",
-          "url": "https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Commercial-Job-Site-Solutions---12-Month-Placement-Scheme_R0000407658-1",
-          "source": "Caterpillar UK placements",
-          "first_seen": "2026-12-07",
+          "why": "12-month business IP at Toyota GB Eco-HQ; marketing/business degree with a year in industry; from £25,500; closes 18 Dec 2026.",
+          "url": "https://www.jobtrain.co.uk/Toyota/Job/JobDetail?JobId=469",
+          "source": "Toyota GB careers",
+          "first_seen": "2026-11-16",
           "employee_cap": "over_20k",
           "region": "UK",
           "link": {
             "status": "ok",
             "http_status": 200,
-            "final_url": "https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Commercial-Job-Site-Solutions---12-Month-Placement-Scheme_R0000407658-1",
-            "checked_at": "2026-12-07T09:09:05Z"
+            "final_url": "https://www.jobtrain.co.uk/Toyota/Job/JobDetail?JobId=469",
+            "checked_at": "2026-12-14T09:06:29Z"
           }
         },
         {
@@ -479,7 +416,7 @@
           "start": "2027-07-01",
           "deadline": "2026-12-19",
           "function": "Finance",
-          "why": "NEW 13-month UKI sales-finance IP from 1 Jul 2027: GreenLake forecasting, vendor rebates and exec reporting packs; second-year undergrad on track for a 2:1; closes 19 Dec 2026. HPE well over 20,000 people.",
+          "why": "13-month UKI sales-finance IP from 1 Jul 2027: GreenLake forecasting, vendor rebates and exec reporting packs; second-year undergrad on track for a 2:1; closes 19 Dec 2026. HPE well over 20,000 people.",
           "url": "https://higherin.com/jobs/47256/hewlett-packard-enterprise/finance-strategy-planning-placement-2027",
           "source": "Higherin (formerly RateMyPlacement)",
           "first_seen": "2026-12-07",
@@ -489,7 +426,70 @@
             "status": "ok",
             "http_status": 200,
             "final_url": "https://higherin.com/jobs/47256/hewlett-packard-enterprise/finance-strategy-planning-placement-2027",
-            "checked_at": "2026-12-07T09:09:05Z"
+            "checked_at": "2026-12-14T09:06:30Z"
+          }
+        },
+        {
+          "title": "Stage – Assistant.e Chef.fe de Projet Joaillerie (July 2027)",
+          "company": "Louis Vuitton (LVMH)",
+          "location": "Paris, France",
+          "duration": "6 months",
+          "start": "2027-07-01",
+          "deadline": "unknown (applications open)",
+          "function": "Marketing",
+          "why": "NEW 6-month Louis Vuitton jewellery project-assistant stage from 1 Jul 2027: LV.com launches, product copy, shootings and competitive studies in Paris. LVMH group well over 20,000 people.",
+          "url": "https://www.lvmh.com/en/join-us/our-job-offers/LVM34744",
+          "source": "LVMH job offers",
+          "first_seen": "2026-12-14",
+          "employee_cap": "over_20k",
+          "region": "International",
+          "link": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://www.lvmh.com/en/join-us/our-job-offers/LVM34744",
+            "checked_at": "2026-12-14T09:06:30Z"
+          }
+        },
+        {
+          "title": "Brand Manager Assistant – Stage Mai 2027",
+          "company": "Moët Hennessy (LVMH)",
+          "location": "Paris, France",
+          "duration": "6 months",
+          "start": "2027-05-03",
+          "deadline": "unknown (applications open)",
+          "function": "Marketing",
+          "why": "NEW 6-month Moët Hennessy Travel Retail brand-manager assistant stage from 3 May 2027: 360° activations, launch materials and regional rollouts across APAC, EMEA and Americas.",
+          "url": "https://www.lvmh.com/en/join-us/our-job-offers/MHTR00063",
+          "source": "LVMH job offers",
+          "first_seen": "2026-12-14",
+          "employee_cap": "over_20k",
+          "region": "International",
+          "link": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://www.lvmh.com/en/join-us/our-job-offers/MHTR00063",
+            "checked_at": "2026-12-14T09:06:31Z"
+          }
+        },
+        {
+          "title": "Placement, Client Service, 2027",
+          "company": "AlphaSights",
+          "location": "London, UK",
+          "duration": "12 months",
+          "start": "2027-09",
+          "deadline": "2027-01-31",
+          "function": "Commercial / GTM",
+          "why": "12-month client-service IP from September 2027: expert networks for investors and strategy teams; 2:1, graduate 2029; £30,000–35,000; closes 31 Jan 2027. AlphaSights ~3,600 people.",
+          "url": "https://higherin.com/jobs/43651/alphasights/client-service-placement-2027",
+          "source": "Higherin (formerly RateMyPlacement)",
+          "first_seen": "2026-11-23",
+          "employee_cap": "under_20k",
+          "region": "UK",
+          "link": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://higherin.com/jobs/43651/alphasights/client-service-placement-2027",
+            "checked_at": "2026-12-14T09:06:31Z"
           }
         }
       ]
@@ -501,27 +501,6 @@
       "employee_cap": "under_20k",
       "offers": [
         {
-          "title": "Register Your Interest - Digital & Marketing Executive Industry Placement 2027",
-          "company": "Ceva Sant\u00e9 Animale",
-          "location": "High Wycombe, UK",
-          "duration": "12\u201314 months",
-          "start": "2027",
-          "deadline": "unknown (register interest until applications open)",
-          "function": "Marketing",
-          "why": "12\u201314 month companion-animal digital/e-commerce marketing IP in High Wycombe: Feliway, Adaptil and Amazon/PPC campaigns; marketing/business 2:1; \u00a324,000. Ceva ~7,200 people.",
-          "url": "https://higherin.com/jobs/42886/ceva-sante-animale/register-your-interest-digital-marketing-executive-industry-placement-2027",
-          "source": "Higherin (formerly RateMyPlacement)",
-          "first_seen": "2026-11-30",
-          "employee_cap": "under_20k",
-          "region": "UK",
-          "link": {
-            "status": "ok",
-            "http_status": 200,
-            "final_url": "https://higherin.com/jobs/42886/ceva-sante-animale/register-your-interest-digital-marketing-executive-industry-placement-2027",
-            "checked_at": "2026-12-07T09:09:05Z"
-          }
-        },
-        {
           "title": "Placement, Client Service, 2027",
           "company": "AlphaSights",
           "location": "London, UK",
@@ -529,7 +508,7 @@
           "start": "2027-09",
           "deadline": "2027-01-31",
           "function": "Commercial / GTM",
-          "why": "12-month client-service IP from September 2027: expert networks for investors and strategy teams; 2:1, graduate 2029; \u00a330,000\u201335,000; closes 31 Jan 2027. AlphaSights ~3,600 people.",
+          "why": "12-month client-service IP from September 2027: expert networks for investors and strategy teams; 2:1, graduate 2029; £30,000–35,000; closes 31 Jan 2027. AlphaSights ~3,600 people.",
           "url": "https://higherin.com/jobs/43651/alphasights/client-service-placement-2027",
           "source": "Higherin (formerly RateMyPlacement)",
           "first_seen": "2026-11-23",
@@ -539,91 +518,70 @@
             "status": "ok",
             "http_status": 200,
             "final_url": "https://higherin.com/jobs/43651/alphasights/client-service-placement-2027",
-            "checked_at": "2026-12-07T09:09:06Z"
+            "checked_at": "2026-12-14T09:06:31Z"
           }
         },
         {
-          "title": "E-Commerce Placement",
-          "company": "Church & Dwight",
-          "location": "London, UK",
-          "duration": "12 months",
-          "start": "2027-06",
-          "deadline": "2026-12-11",
-          "function": "Commercial / GTM",
-          "why": "12-month hybrid e-commerce sales/digital-marketing IP in London: retailer execution, search, content and listings; closes 11 Dec 2026. Church & Dwight ~5,550 people.",
-          "url": "https://higherin.com/jobs/44986/church-dwight/e-commerce-placement",
-          "source": "Higherin (formerly RateMyPlacement)",
-          "first_seen": "2026-10-26",
-          "employee_cap": "under_20k",
-          "region": "UK",
-          "link": {
-            "status": "ok",
-            "http_status": 200,
-            "final_url": "https://higherin.com/jobs/44986/church-dwight/e-commerce-placement",
-            "checked_at": "2026-12-07T09:09:06Z"
-          }
-        },
-        {
-          "title": "Consumer Engagement Placement",
-          "company": "Church & Dwight",
-          "location": "London, UK",
-          "duration": "12 months",
-          "start": "2027-06",
-          "deadline": "2026-12-11",
+          "title": "Register Your Interest - Digital & Marketing Executive Industry Placement 2027",
+          "company": "Ceva Santé Animale",
+          "location": "High Wycombe, UK",
+          "duration": "12–14 months",
+          "start": "2027",
+          "deadline": "unknown (register interest until applications open)",
           "function": "Marketing",
-          "why": "12-month hybrid consumer-engagement IP in London from June 2027: feedback, claims and engagement strategy; business/comms degree; closes 11 Dec 2026. Church & Dwight ~5,550 people.",
-          "url": "https://higherin.com/jobs/44980/church-dwight/consumer-engagement-placement",
+          "why": "12–14 month companion-animal digital/e-commerce marketing IP in High Wycombe: Feliway, Adaptil and Amazon/PPC campaigns; marketing/business 2:1; £24,000. Ceva ~7,200 people.",
+          "url": "https://higherin.com/jobs/42886/ceva-sante-animale/register-your-interest-digital-marketing-executive-industry-placement-2027",
           "source": "Higherin (formerly RateMyPlacement)",
-          "first_seen": "2026-10-26",
+          "first_seen": "2026-11-30",
           "employee_cap": "under_20k",
           "region": "UK",
           "link": {
             "status": "ok",
             "http_status": 200,
-            "final_url": "https://higherin.com/jobs/44980/church-dwight/consumer-engagement-placement",
-            "checked_at": "2026-12-07T09:09:07Z"
+            "final_url": "https://higherin.com/jobs/42886/ceva-sante-animale/register-your-interest-digital-marketing-executive-industry-placement-2027",
+            "checked_at": "2026-12-14T09:06:31Z"
           }
         },
         {
-          "title": "Commercial Audit 12 Month Placement Programme (Summer 2027) - Birmingham",
-          "company": "Grant Thornton UK",
-          "location": "Birmingham, UK",
+          "title": "Commercial Placement 2027",
+          "company": "MBDA",
+          "location": "Stevenage, UK",
           "duration": "12 months",
           "start": "2027",
-          "deadline": "unknown (applications open; rolling)",
-          "function": "Finance",
-          "why": "NEW 12-month commercial-audit sandwich in Birmingham across private capital, public interest or entrepreneurial services; \u00a329,000; posted 4 Dec 2026. Grant Thornton UK ~6,000 people.",
-          "url": "https://www.grantthornton.co.uk/careers/early-careers-job-search/commercial-audit-12-month-placement-programme-summer-2027---birmingham_trn27_204/",
-          "source": "Grant Thornton internships and placements",
-          "first_seen": "2026-12-07",
+          "deadline": "2027-01-04",
+          "function": "Commercial / GTM",
+          "why": "NEW 12-month commercial IP in Stevenage: winning work, contract negotiation and customer-facing commercial support; business/management/politics/law/economics; £24,460; closes 4 Jan 2027. MBDA ~15,000 people.",
+          "url": "https://higherin.com/jobs/44792/mbda/commercial-placement-2027",
+          "source": "Higherin (formerly RateMyPlacement)",
+          "first_seen": "2026-12-14",
           "employee_cap": "under_20k",
           "region": "UK",
           "link": {
             "status": "ok",
             "http_status": 200,
-            "final_url": "https://www.grantthornton.co.uk/careers/early-careers-job-search/commercial-audit-12-month-placement-programme-summer-2027---birmingham_trn27_204/",
-            "checked_at": "2026-12-07T09:09:07Z"
+            "final_url": "https://higherin.com/jobs/44792/mbda/commercial-placement-2027",
+            "checked_at": "2026-12-14T09:06:32Z"
           }
         },
         {
-          "title": "Private Capital Audit 12 Month Placement Programme (Summer 2027) - Reading",
-          "company": "Grant Thornton UK",
-          "location": "Reading, UK",
+          "title": "Register Your Interest - Commercial Excellence Placement 2027",
+          "company": "Sobi",
+          "location": "Cambridge, UK",
           "duration": "12 months",
           "start": "2027",
-          "deadline": "unknown (applications open; rolling)",
-          "function": "Finance",
-          "why": "NEW 12-month private-capital audit sandwich in Reading; \u00a329,300; posted 3 Dec 2026. Grant Thornton UK ~6,000 people.",
-          "url": "https://www.grantthornton.co.uk/careers/early-careers-job-search/private-capital-audit-12-month-placement-programme-summer-2027---reading_trn27_220/",
-          "source": "Grant Thornton internships and placements",
-          "first_seen": "2026-12-07",
+          "deadline": "unknown (register interest)",
+          "function": "Commercial / GTM",
+          "why": "12-month commercial-excellence placement in Cambridge: analytics, digital marketing and commercial insight in rare-disease biotech. Sobi ~1,800 people.",
+          "url": "https://higherin.com/jobs/42974/sobi-swedish-orphan-biovitrum-ltd/register-your-interest-commercial-excellence-placement-2027",
+          "source": "Higherin (formerly RateMyPlacement)",
+          "first_seen": "2026-10-06",
           "employee_cap": "under_20k",
           "region": "UK",
           "link": {
             "status": "ok",
             "http_status": 200,
-            "final_url": "https://www.grantthornton.co.uk/careers/early-careers-job-search/private-capital-audit-12-month-placement-programme-summer-2027---reading_trn27_220/",
-            "checked_at": "2026-12-07T09:09:08Z"
+            "final_url": "https://higherin.com/jobs/42974/sobi-swedish-orphan-biovitrum-ltd/register-your-interest-commercial-excellence-placement-2027",
+            "checked_at": "2026-12-14T09:06:32Z"
           }
         },
         {
@@ -634,7 +592,7 @@
           "start": "2027-07",
           "deadline": "unknown (rolling)",
           "function": "Consulting",
-          "why": "12-month Business Design & Transformation consulting IP from July 2027 in Bristol: operating models, change and client delivery; any degree graduating 2029; \u00a326,230. PA ~4,000 people.",
+          "why": "12-month Business Design & Transformation consulting IP from July 2027 in Bristol: operating models, change and client delivery; any degree graduating 2029; £26,230. PA ~4,000 people.",
           "url": "https://www.paconsulting.com/jobs/2027-industrial-placement-consulting-business-design-transformation-bristol-744000157052178",
           "source": "PA Consulting UK industrial placements",
           "first_seen": "2026-11-23",
@@ -644,7 +602,7 @@
             "status": "ok",
             "http_status": 200,
             "final_url": "https://www.paconsulting.com/jobs/2027-industrial-placement-consulting-business-design-transformation-bristol-744000157052178",
-            "checked_at": "2026-12-07T09:09:08Z"
+            "checked_at": "2026-12-14T09:06:33Z"
           }
         },
         {
@@ -655,7 +613,7 @@
           "start": "2027-07",
           "deadline": "unknown (rolling; opened 22 Oct 2026)",
           "function": "Consulting",
-          "why": "12-month People & Change consulting IP from July 2027 in Belfast: workforce transformation, employee experience and culture; any degree graduating 2029; \u00a326,230. PA ~4,000 people.",
+          "why": "12-month People & Change consulting IP from July 2027 in Belfast: workforce transformation, employee experience and culture; any degree graduating 2029; £26,230. PA ~4,000 people.",
           "url": "https://www.paconsulting.com/jobs/2027-industrial-placement-consulting-people-change-belfast-744000157086279",
           "source": "PA Consulting UK industrial placements",
           "first_seen": "2026-11-02",
@@ -665,7 +623,7 @@
             "status": "ok",
             "http_status": 200,
             "final_url": "https://www.paconsulting.com/jobs/2027-industrial-placement-consulting-people-change-belfast-744000157086279",
-            "checked_at": "2026-12-07T09:09:09Z"
+            "checked_at": "2026-12-14T09:06:34Z"
           }
         },
         {
@@ -686,28 +644,28 @@
             "status": "ok",
             "http_status": 200,
             "final_url": "https://careers.oxfordeconomics.com/en/postings/0f831a56-2ad7-4ee9-a267-b5a2954f37d9",
-            "checked_at": "2026-12-07T09:09:10Z"
+            "checked_at": "2026-12-14T09:06:34Z"
           }
         },
         {
-          "title": "Tax Placement \u2014 Manchester \u2014 September 2027",
-          "company": "RSM UK",
-          "location": "Manchester, UK",
+          "title": "Private Capital Audit 12 Month Placement Programme (Summer 2027) - Reading",
+          "company": "Grant Thornton UK",
+          "location": "Reading, UK",
           "duration": "12 months",
-          "start": "2027-09",
-          "deadline": "unknown (applications open; start date mandatory)",
+          "start": "2027",
+          "deadline": "unknown (applications open; rolling)",
           "function": "Finance",
-          "why": "12-month sandwich tax placement from September 2027 in Manchester; start date mandatory. RSM UK ~6,300 people.",
-          "url": "https://www.rsmuk.com/careers/jobs/ec309",
-          "source": "RSM UK early careers",
-          "first_seen": "2026-10-19",
+          "why": "12-month private-capital audit sandwich in Reading; £29,300; still listed on Grant Thornton’s public careers site. Grant Thornton UK ~6,000 people.",
+          "url": "https://www.grantthornton.co.uk/careers/early-careers-job-search/private-capital-audit-12-month-placement-programme-summer-2027---reading_trn27_220/",
+          "source": "Grant Thornton internships and placements",
+          "first_seen": "2026-12-07",
           "employee_cap": "under_20k",
           "region": "UK",
           "link": {
             "status": "ok",
             "http_status": 200,
-            "final_url": "https://www.rsmuk.com/careers/jobs/ec309",
-            "checked_at": "2026-12-07T09:09:10Z"
+            "final_url": "https://www.grantthornton.co.uk/careers/early-careers-job-search/private-capital-audit-12-month-placement-programme-summer-2027---reading_trn27_220/",
+            "checked_at": "2026-12-14T09:06:35Z"
           }
         },
         {
@@ -728,7 +686,7 @@
             "status": "ok",
             "http_status": 200,
             "final_url": "https://higherin.com/jobs/44513/rsm/consulting-placement-birmingham-september-2027",
-            "checked_at": "2026-12-07T09:09:10Z"
+            "checked_at": "2026-12-14T09:06:35Z"
           }
         },
         {
@@ -749,19 +707,40 @@
             "status": "ok",
             "http_status": 200,
             "final_url": "https://higherin.com/jobs/44570/rsm/consulting-placement-liverpool-september-2027",
-            "checked_at": "2026-12-07T09:09:11Z"
+            "checked_at": "2026-12-14T09:06:35Z"
           }
         },
         {
-          "title": "Audit & Assurance \u2014 Placement Student 2027",
+          "title": "Tax Placement — Manchester — September 2027",
+          "company": "RSM UK",
+          "location": "Manchester, UK",
+          "duration": "12 months",
+          "start": "2027-09",
+          "deadline": "unknown (applications open; start date mandatory)",
+          "function": "Finance",
+          "why": "12-month sandwich tax placement from September 2027 in Manchester; start date mandatory. RSM UK ~6,300 people.",
+          "url": "https://www.rsmuk.com/careers/jobs/ec309",
+          "source": "RSM UK early careers",
+          "first_seen": "2026-10-19",
+          "employee_cap": "under_20k",
+          "region": "UK",
+          "link": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://www.rsmuk.com/careers/jobs/ec309",
+            "checked_at": "2026-12-14T09:06:36Z"
+          }
+        },
+        {
+          "title": "Company Secretarial — Placement Student 2027",
           "company": "Menzies LLP",
-          "location": "Gatwick, UK",
+          "location": "Fareham, UK",
           "duration": "12 months",
           "start": "2027",
           "deadline": "unknown (applications open)",
           "function": "Finance",
-          "why": "12-month audit sandwich in Gatwick at an independent B Corp (~1,100 people).",
-          "url": "https://menzies.pinpointhq.com/en/postings/f90aa516-3c49-48b2-b77f-e97fadb7ac26",
+          "why": "12-month company-secretarial sandwich in Fareham at an independent B Corp (~1,100 people).",
+          "url": "https://menzies.pinpointhq.com/en/postings/100e8840-8bd5-4b54-ad51-9a4c5808d74f",
           "source": "Menzies LLP careers",
           "first_seen": "2026-10-12",
           "employee_cap": "under_20k",
@@ -769,54 +748,12 @@
           "link": {
             "status": "ok",
             "http_status": 200,
-            "final_url": "https://menzies.pinpointhq.com/",
-            "checked_at": "2026-12-07T09:09:11Z"
+            "final_url": "https://menzies.pinpointhq.com/en/postings/100e8840-8bd5-4b54-ad51-9a4c5808d74f",
+            "checked_at": "2026-12-14T09:06:36Z"
           }
         },
         {
-          "title": "Supply Planning Placement",
-          "company": "Church & Dwight",
-          "location": "Folkestone, UK",
-          "duration": "12 months",
-          "start": "2027",
-          "deadline": "2026-12-11",
-          "function": "Operations",
-          "why": "12-month supply-planning IP in Folkestone; closes 11 Dec 2026. Church & Dwight ~5,550 people.",
-          "url": "https://higherin.com/jobs/44981/church-dwight/supply-planning-placement",
-          "source": "Higherin (formerly RateMyPlacement)",
-          "first_seen": "2026-10-19",
-          "employee_cap": "under_20k",
-          "region": "UK",
-          "link": {
-            "status": "ok",
-            "http_status": 200,
-            "final_url": "https://higherin.com/jobs/44981/church-dwight/supply-planning-placement",
-            "checked_at": "2026-12-07T09:09:13Z"
-          }
-        },
-        {
-          "title": "Deal Advisory \u2014 Placement Student 2027",
-          "company": "Menzies LLP",
-          "location": "Fareham, UK",
-          "duration": "12 months",
-          "start": "2027",
-          "deadline": "unknown (applications open)",
-          "function": "Finance",
-          "why": "12-month deal-advisory sandwich in Fareham at an independent B Corp (~1,100 people); 2:2 any degree.",
-          "url": "https://menzies.pinpointhq.com/en/postings/981db595-21a5-411d-be7a-00aeabeb8cb1",
-          "source": "Menzies LLP careers",
-          "first_seen": "2026-11-09",
-          "employee_cap": "under_20k",
-          "region": "UK",
-          "link": {
-            "status": "ok",
-            "http_status": 200,
-            "final_url": "https://menzies.pinpointhq.com/",
-            "checked_at": "2026-12-07T09:09:13Z"
-          }
-        },
-        {
-          "title": "Tax Placement \u2014 Nottingham \u2014 September 2027",
+          "title": "Tax Placement — Nottingham — September 2027",
           "company": "RSM UK",
           "location": "Nottingham, UK",
           "duration": "12 months",
@@ -833,7 +770,91 @@
             "status": "ok",
             "http_status": 200,
             "final_url": "https://www.rsmuk.com/careers/jobs/ec81",
-            "checked_at": "2026-12-07T09:09:14Z"
+            "checked_at": "2026-12-14T09:06:37Z"
+          }
+        },
+        {
+          "title": "Tax Placement — Birmingham — September 2027",
+          "company": "RSM UK",
+          "location": "Birmingham, UK",
+          "duration": "12 months",
+          "start": "2027-09",
+          "deadline": "unknown (applications open; start date mandatory)",
+          "function": "Finance",
+          "why": "12-month sandwich tax placement from September 2027 in Birmingham; start date mandatory. RSM UK ~6,300 people.",
+          "url": "https://www.rsmuk.com/careers/jobs/ec62",
+          "source": "RSM UK early careers",
+          "first_seen": "2026-10-12",
+          "employee_cap": "under_20k",
+          "region": "UK",
+          "link": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://www.rsmuk.com/careers/jobs/ec62",
+            "checked_at": "2026-12-14T09:06:37Z"
+          }
+        },
+        {
+          "title": "Audit Placement — Guildford — September 2027",
+          "company": "RSM UK",
+          "location": "Guildford, UK",
+          "duration": "12 months",
+          "start": "2027-09",
+          "deadline": "unknown (applications open; start date mandatory)",
+          "function": "Finance",
+          "why": "12-month sandwich audit placement from September 2027 in Guildford; start date mandatory. RSM UK ~6,300 people.",
+          "url": "https://www.rsmuk.com/careers/jobs/ec196",
+          "source": "RSM UK early careers",
+          "first_seen": "2026-10-12",
+          "employee_cap": "under_20k",
+          "region": "UK",
+          "link": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://www.rsmuk.com/careers/jobs/ec196",
+            "checked_at": "2026-12-14T09:06:37Z"
+          }
+        },
+        {
+          "title": "Audit Placement — Reading — September 2027",
+          "company": "RSM UK",
+          "location": "Reading, UK",
+          "duration": "12 months",
+          "start": "2027-09",
+          "deadline": "unknown (applications open; start date mandatory)",
+          "function": "Finance",
+          "why": "12-month sandwich audit placement from September 2027 in Reading; start date mandatory. RSM UK ~6,300 people.",
+          "url": "https://www.rsmuk.com/careers/jobs/ec202",
+          "source": "RSM UK early careers",
+          "first_seen": "2026-10-12",
+          "employee_cap": "under_20k",
+          "region": "UK",
+          "link": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://www.rsmuk.com/careers/jobs/ec202",
+            "checked_at": "2026-12-14T09:06:37Z"
+          }
+        },
+        {
+          "title": "Audit Placement — Aberdeen — September 2027",
+          "company": "RSM UK",
+          "location": "Aberdeen, UK",
+          "duration": "12 months",
+          "start": "2027-09",
+          "deadline": "unknown (applications open; start date mandatory)",
+          "function": "Finance",
+          "why": "12-month sandwich audit placement from September 2027 in Aberdeen; start date mandatory. RSM UK ~6,300 people.",
+          "url": "https://www.rsmuk.com/careers/jobs/ec92",
+          "source": "RSM UK early careers",
+          "first_seen": "2026-10-12",
+          "employee_cap": "under_20k",
+          "region": "UK",
+          "link": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://www.rsmuk.com/careers/jobs/ec92",
+            "checked_at": "2026-12-14T09:06:37Z"
           }
         },
         {
@@ -854,70 +875,7 @@
             "status": "ok",
             "http_status": 200,
             "final_url": "https://higherin.com/jobs/43792/forvis-mazars/register-your-interest-industrial-placements-2027",
-            "checked_at": "2026-12-07T09:09:14Z"
-          }
-        },
-        {
-          "title": "Tax Placement \u2014 Birmingham \u2014 September 2027",
-          "company": "RSM UK",
-          "location": "Birmingham, UK",
-          "duration": "12 months",
-          "start": "2027-09",
-          "deadline": "unknown (applications open; start date mandatory)",
-          "function": "Finance",
-          "why": "12-month sandwich tax placement from September 2027 in Birmingham; start date mandatory. RSM UK ~6,300 people.",
-          "url": "https://www.rsmuk.com/careers/jobs/ec62",
-          "source": "RSM UK early careers",
-          "first_seen": "2026-10-12",
-          "employee_cap": "under_20k",
-          "region": "UK",
-          "link": {
-            "status": "ok",
-            "http_status": 200,
-            "final_url": "https://www.rsmuk.com/careers/jobs/ec62",
-            "checked_at": "2026-12-07T09:09:15Z"
-          }
-        },
-        {
-          "title": "Deal Advisory \u2014 Placement Student 2027",
-          "company": "Menzies LLP",
-          "location": "London, UK",
-          "duration": "12 months",
-          "start": "2027",
-          "deadline": "unknown (applications open)",
-          "function": "Finance",
-          "why": "12-month deal-advisory sandwich in London at an independent B Corp (~1,100 people); 2:2 any degree.",
-          "url": "https://menzies.pinpointhq.com/en/postings/378239ee-5b71-4886-af47-236693e29acf",
-          "source": "Menzies LLP careers",
-          "first_seen": "2026-10-06",
-          "employee_cap": "under_20k",
-          "region": "UK",
-          "link": {
-            "status": "ok",
-            "http_status": 200,
-            "final_url": "https://menzies.pinpointhq.com/",
-            "checked_at": "2026-12-07T09:09:15Z"
-          }
-        },
-        {
-          "title": "Accountancy \u2014 Placement Student 2027",
-          "company": "Menzies LLP",
-          "location": "Staines-upon-Thames, UK",
-          "duration": "12 months",
-          "start": "2027",
-          "deadline": "unknown (applications open)",
-          "function": "Finance",
-          "why": "12-month accountancy sandwich in Staines-upon-Thames at an independent B Corp (~1,100 people).",
-          "url": "https://menzies.pinpointhq.com/en/postings/06239942-7a5e-4652-96ca-46bff6c6726d",
-          "source": "Menzies LLP careers",
-          "first_seen": "2026-10-06",
-          "employee_cap": "under_20k",
-          "region": "UK",
-          "link": {
-            "status": "ok",
-            "http_status": 200,
-            "final_url": "https://menzies.pinpointhq.com/en/postings/06239942-7a5e-4652-96ca-46bff6c6726d",
-            "checked_at": "2026-12-07T09:09:16Z"
+            "checked_at": "2026-12-14T09:06:37Z"
           }
         }
       ]
@@ -925,45 +883,45 @@
   },
   "offers": [
     {
-      "title": "Marketing Operations Industrial Placement",
-      "company": "Mercedes-AMG PETRONAS F1 Team",
-      "location": "Brackley, UK",
+      "title": "Future Ready Placement Year - Marketing",
+      "company": "Henkel",
+      "location": "Hemel Hempstead, UK",
       "duration": "12 months",
-      "start": "2027-06",
-      "deadline": "2026-12-08",
+      "start": "2027-07",
+      "deadline": "unknown (open while listed)",
       "function": "Marketing",
-      "why": "12-month marketing-operations IP from late June 2027: toolkits, events/hospitality, asset logistics and race-week support at the Brackley factory; business/marketing/events background; closes 23:59 on 8 Dec 2026.",
-      "url": "https://www.mercedesamgf1.com/careers/vacancies/902",
-      "source": "Mercedes-AMG F1 industrial placements",
-      "first_seen": "2026-11-30",
+      "why": "NEW 12-month Future Ready marketing IP from July 2027: brand and trade marketing, consumer insights, product launches and campaign performance at Henkel UK (Schwarzkopf, Pritt, Loctite). Henkel group well over 20,000 people.",
+      "url": "https://www.henkel.co.uk/careers/find-your-job-apply/2279496-2279496",
+      "source": "Henkel UK Future Ready placements",
+      "first_seen": "2026-12-14",
       "employee_cap": "over_20k",
       "region": "UK",
       "link": {
         "status": "ok",
         "http_status": 200,
-        "final_url": "https://www.mercedesamgf1.com/careers/vacancies/902",
-        "checked_at": "2026-12-07T09:08:57Z"
+        "final_url": "https://www.henkel.co.uk/careers/find-your-job-apply/2279496-2279496",
+        "checked_at": "2026-12-14T09:06:21Z"
       }
     },
     {
-      "title": "Marketing Industrial Placement, 2027",
-      "company": "GSK",
+      "title": "Consumer Relations Industrial Placement",
+      "company": "Haleon",
       "location": "London, UK",
       "duration": "12 months",
-      "start": "2027-06",
-      "deadline": "2026-12-09",
+      "start": "2027-06-28",
+      "deadline": "2027-01-08",
       "function": "Marketing",
-      "why": "12-month marketing IP at GSK HQ from June 2027: global specialty-brand marketing and ViiV UK marketing streams; \u00a328,900 plus bonus; penultimate-year students at a UK/ROI university; closes 9 Dec 2026 (may close earlier).",
-      "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/UK--London--New-Oxford-Street/Marketing-Industrial-Placement--2027_445786-1",
-      "source": "GSK internships and placements",
-      "first_seen": "2026-11-23",
+      "why": "NEW 12-month Global Consumer Relations IP at Haleon Bankside from 28 Jun 2027: voice-of-consumer insights, consumer-care service improvements and reporting; £30,128; 2nd-year students; closes 8 Jan 2027. Haleon group over 20,000 people.",
+      "url": "https://careers.haleon.com/careers/job/563705892697072",
+      "source": "Haleon industrial placements",
+      "first_seen": "2026-12-14",
       "employee_cap": "over_20k",
       "region": "UK",
       "link": {
         "status": "ok",
         "http_status": 200,
-        "final_url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/UK--London--New-Oxford-Street/Marketing-Industrial-Placement--2027_445786-1",
-        "checked_at": "2026-12-07T09:08:57Z"
+        "final_url": "https://careers.haleon.com/careers/job/563705892697072",
+        "checked_at": "2026-12-14T09:06:21Z"
       }
     },
     {
@@ -974,7 +932,7 @@
       "start": "2027",
       "deadline": "2027-02-02",
       "function": "Marketing",
-      "why": "NEW Honda Europe motorcycles marketing IP in Bracknell: TikTok filming/editing, community management, campaign pages and agency briefs; marketing/digital/comms degree; closes 2 Feb 2027. Honda group well over 20,000 people.",
+      "why": "Honda Europe motorcycles marketing IP in Bracknell: TikTok filming/editing, community management, campaign pages and agency briefs; marketing/digital/comms degree; closes 2 Feb 2027. Honda group well over 20,000 people.",
       "url": "https://jobs.honda.eu/job/Bracknell-Undergraduate-Motorcycles-Marketing-Content-Executive/1453524733/",
       "source": "Honda Motor Europe undergraduate placements",
       "first_seen": "2026-12-07",
@@ -984,49 +942,7 @@
         "status": "ok",
         "http_status": 200,
         "final_url": "https://jobs.honda.eu/job/Bracknell-Undergraduate-Motorcycles-Marketing-Content-Executive/1453524733/",
-        "checked_at": "2026-12-07T09:08:57Z"
-      }
-    },
-    {
-      "title": "Undergraduate - Branding & Apparel",
-      "company": "Honda Motor Europe",
-      "location": "Bracknell, UK",
-      "duration": "unknown (placement-type)",
-      "start": "2027",
-      "deadline": "unknown (applications open)",
-      "function": "Marketing",
-      "why": "NEW Honda Europe branding/apparel IP in Bracknell: collection launches, dealer branding, merchandising guidelines and brand activations across European markets; marketing/business/brand-management degree.",
-      "url": "https://jobs.honda.eu/job/Bracknell-Undergraduate-Branding-&-Apparel/1453524833/",
-      "source": "Honda Motor Europe undergraduate placements",
-      "first_seen": "2026-12-07",
-      "employee_cap": "over_20k",
-      "region": "UK",
-      "link": {
-        "status": "ok",
-        "http_status": 200,
-        "final_url": "https://jobs.honda.eu/job/Bracknell-Undergraduate-Branding-&-Apparel/1453524833/",
-        "checked_at": "2026-12-07T09:08:58Z"
-      }
-    },
-    {
-      "title": "Placement Year - UK&I Commercial Marketing Intern",
-      "company": "HP",
-      "location": "Reading, UK",
-      "duration": "13 months",
-      "start": "2027-07",
-      "deadline": "unknown (applications open)",
-      "function": "Marketing",
-      "why": "NEW 13-month UK&I commercial-marketing IP from July 2027 to July 2028: Future of Work campaigns, sales enablement, social and customer events at Reading HQ; marketing/comms/business degree with a placement year. HP Inc. well over 20,000 people.",
-      "url": "https://hp.wd5.myworkdayjobs.com/en-US/EXTEU-AC-CareerSite/job/Placement-Year---Marketing-Intern-WSS_UNI4898",
-      "source": "HP UK placement internships",
-      "first_seen": "2026-12-07",
-      "employee_cap": "over_20k",
-      "region": "UK",
-      "link": {
-        "status": "ok",
-        "http_status": 200,
-        "final_url": "https://hp.wd5.myworkdayjobs.com/en-US/EXTEU-AC-CareerSite/job/Placement-Year---Marketing-Intern-WSS_UNI4898",
-        "checked_at": "2026-12-07T09:08:58Z"
+        "checked_at": "2026-12-14T09:06:21Z"
       }
     },
     {
@@ -1037,7 +953,7 @@
       "start": "2027",
       "deadline": "2026-12-18",
       "function": "Marketing",
-      "why": "12-month digital/brand marketing IP at Toyota GB Eco-HQ: content, campaigns, digital platforms and customer journeys; marketing/business degree with a year in industry; from \u00a325,500 plus \u00a31k relocation; closes 18 Dec 2026.",
+      "why": "12-month digital/brand marketing IP at Toyota GB Eco-HQ: content, campaigns, digital platforms and customer journeys; marketing/business degree with a year in industry; from £25,500 plus £1k relocation; closes 18 Dec 2026.",
       "url": "https://www.jobtrain.co.uk/Toyota/Job/JobDetail?JobId=464",
       "source": "Toyota GB careers",
       "first_seen": "2026-11-16",
@@ -1047,19 +963,19 @@
         "status": "ok",
         "http_status": 200,
         "final_url": "https://www.jobtrain.co.uk/Toyota/Job/JobDetail?JobId=464",
-        "checked_at": "2026-12-07T09:08:59Z"
+        "checked_at": "2026-12-14T09:06:22Z"
       }
     },
     {
-      "title": "2027 Marketing & Merchandising Placement Scheme",
+      "title": "2027 Placement Opportunities (Merchandising, Business & Commercial)",
       "company": "TUI",
-      "location": "Luton, UK",
+      "location": "Luton / Surbiton, UK",
       "duration": "12 months",
       "start": "2027",
       "deadline": "2026-12-23",
       "function": "Marketing",
-      "why": "12-month digital merchandising/promotions IP in Luton: on-site campaigns for tui.co.uk, trading analysis and promotional execution; penultimate year; \u00a324,600; closes 23 Dec 2026.",
-      "url": "https://careers.tuigroup.com/en/job/luton/2027-marketing-and-merchandising-placement-scheme/2937/46646795904",
+      "why": "Official 2027 TUI UK&I placement hub still live: merchandising & promotions in Luton, business & commercial (yield/planning) in Luton, and Crystal Ski commercial in Surbiton; penultimate year; £24,600; closes 23 Dec 2026. Individual vacancy URLs now redirect to the careers homepage.",
+      "url": "https://careers.tuigroup.com/en/placements",
       "source": "TUI Placements UK & I",
       "first_seen": "2026-11-09",
       "employee_cap": "over_20k",
@@ -1067,71 +983,71 @@
       "link": {
         "status": "ok",
         "http_status": 200,
-        "final_url": "https://careers.tuigroup.com/en",
-        "checked_at": "2026-12-07T09:09:00Z"
+        "final_url": "https://careers.tuigroup.com/en/placements",
+        "checked_at": "2026-12-14T09:06:23Z"
       }
     },
     {
-      "title": "Commercial Strategy Industrial Placement",
-      "company": "Mercedes-AMG PETRONAS F1 Team",
-      "location": "Brackley, UK",
+      "title": "Undergraduate - Branding & Apparel",
+      "company": "Honda Motor Europe",
+      "location": "Bracknell, UK",
+      "duration": "unknown (placement-type)",
+      "start": "2027",
+      "deadline": "unknown (applications open)",
+      "function": "Marketing",
+      "why": "Honda Europe branding/apparel IP in Bracknell: collection launches, dealer branding, merchandising guidelines and brand activations across European markets; marketing/business/brand-management degree.",
+      "url": "https://jobs.honda.eu/job/Bracknell-Undergraduate-Branding-&-Apparel/1453524833/",
+      "source": "Honda Motor Europe undergraduate placements",
+      "first_seen": "2026-12-07",
+      "employee_cap": "over_20k",
+      "region": "UK",
+      "link": {
+        "status": "ok",
+        "http_status": 200,
+        "final_url": "https://jobs.honda.eu/job/Bracknell-Undergraduate-Branding-&-Apparel/1453524833/",
+        "checked_at": "2026-12-14T09:06:23Z"
+      }
+    },
+    {
+      "title": "Social Impact Industrial Placement",
+      "company": "Haleon",
+      "location": "London, UK",
       "duration": "12 months",
-      "start": "2027-06",
-      "deadline": "2026-12-08",
+      "start": "2027-06-28",
+      "deadline": "2027-01-08",
       "function": "Strategy",
-      "why": "12-month commercial-strategy IP from late June 2027: sponsorship targeting, competitor benchmarking and new-revenue projects across partnerships, merch and e-commerce; closes 23:59 on 8 Dec 2026.",
-      "url": "https://www.mercedesamgf1.com/careers/vacancies/899",
-      "source": "Mercedes-AMG F1 industrial placements",
-      "first_seen": "2026-11-30",
+      "why": "NEW 12-month Health Inclusivity & Sustainability IP at Haleon Bankside from 28 Jun 2027: social-impact reporting, community investment, thought leadership and employee engagement; £30,128; international studies/economics useful; closes 8 Jan 2027.",
+      "url": "https://careers.haleon.com/careers/job/563705892697146",
+      "source": "Haleon industrial placements",
+      "first_seen": "2026-12-14",
       "employee_cap": "over_20k",
       "region": "UK",
       "link": {
         "status": "ok",
         "http_status": 200,
-        "final_url": "https://www.mercedesamgf1.com/careers/vacancies/899",
-        "checked_at": "2026-12-07T09:09:00Z"
+        "final_url": "https://careers.haleon.com/careers/job/563705892697146",
+        "checked_at": "2026-12-14T09:06:24Z"
       }
     },
     {
-      "title": "2027 Business & Commercial Placement Scheme",
-      "company": "TUI",
-      "location": "Luton, UK",
+      "title": "Undergraduate - European Connectivity Solutions",
+      "company": "Honda Motor Europe",
+      "location": "Bracknell, UK",
       "duration": "12 months",
-      "start": "2027",
-      "deadline": "2026-12-23",
+      "start": "2027-07",
+      "deadline": "unknown (applications open)",
       "function": "Commercial / GTM",
-      "why": "12-month yield or planning/product commercial IP in Luton: holiday pricing, competitor monitoring and destination portfolios; penultimate year; \u00a324,600; closes 23 Dec 2026.",
-      "url": "https://careers.tuigroup.com/en/job/luton/2027-business-and-commercial-placement-scheme/2937/46643036224",
-      "source": "TUI Placements UK & I",
-      "first_seen": "2026-11-09",
+      "why": "NEW 12-month Honda Europe Digital & Data IP from July 2027: connected-product customer experience, competitor/market monitoring, GC5.0 readiness and subscription reporting; marketing/business/digital-transformation degree.",
+      "url": "https://jobs.honda.eu/job/Bracknell-Undergraduate-European-Connectivity-Solutions/1454596433/",
+      "source": "Honda Motor Europe undergraduate placements",
+      "first_seen": "2026-12-14",
       "employee_cap": "over_20k",
       "region": "UK",
       "link": {
         "status": "ok",
         "http_status": 200,
-        "final_url": "https://careers.tuigroup.com/en/job/luton/2027-business-and-commercial-placement-scheme/2937/46643036224",
-        "checked_at": "2026-12-07T09:09:00Z"
-      }
-    },
-    {
-      "title": "2027 - Product Marketing Student Placement",
-      "company": "Toyota GB",
-      "location": "Burgh Heath / Epsom, UK",
-      "duration": "12 months",
-      "start": "2027",
-      "deadline": "2026-12-18",
-      "function": "Marketing",
-      "why": "12-month product-marketing IP at Toyota/Lexus UK: positioning, pricing and consumer offers; marketing/business degree with a year in industry; from \u00a325,500; closes 18 Dec 2026.",
-      "url": "https://www.jobtrain.co.uk/Toyota/Job/JobDetail?JobId=467",
-      "source": "Toyota GB careers",
-      "first_seen": "2026-11-16",
-      "employee_cap": "over_20k",
-      "region": "UK",
-      "link": {
-        "status": "ok",
-        "http_status": 200,
-        "final_url": "https://www.jobtrain.co.uk/Toyota/Job/JobDetail?JobId=467",
-        "checked_at": "2026-12-07T09:09:00Z"
+        "final_url": "https://jobs.honda.eu/job/Bracknell-Undergraduate-European-Connectivity-Solutions/1454596433/",
+        "checked_at": "2026-12-14T09:06:24Z"
       }
     },
     {
@@ -1142,7 +1058,7 @@
       "start": "2027-07",
       "deadline": "2027-01-15",
       "function": "Marketing",
-      "why": "NEW 13-month AV & communications marketing/commercial IP from July 2027: promotions, retailer web content, market-data packs and stock planning; \u00a326,600; course with an integrated placement year; closes 15 Jan 2027.",
+      "why": "13-month AV & communications marketing/commercial IP from July 2027: promotions, retailer web content, market-data packs and stock planning; £26,600; course with an integrated placement year; closes 15 Jan 2027.",
       "url": "https://higherin.com/jobs/47200/panasonic/business-management-and-marketing-assistant-placement-2027-audio-video-communications-13-months",
       "source": "Higherin (formerly RateMyPlacement)",
       "first_seen": "2026-12-07",
@@ -1152,70 +1068,49 @@
         "status": "ok",
         "http_status": 200,
         "final_url": "https://higherin.com/jobs/47200/panasonic/business-management-and-marketing-assistant-placement-2027-audio-video-communications-13-months",
-        "checked_at": "2026-12-07T09:09:02Z"
+        "checked_at": "2026-12-14T09:06:25Z"
       }
     },
     {
-      "title": "Aon Industrial Placement Programme 2027 - Marketing and Communications",
-      "company": "Aon",
-      "location": "London, UK",
-      "duration": "12 months",
-      "start": "2027-09-01",
-      "deadline": "2026-12-07",
-      "function": "Marketing",
-      "why": "12-month marketing/comms IP from 1 Sep 2027: campaigns, brand, events, internal comms and media relations; 2:1 any degree (marketing/business useful); closes 7 Dec 2026.",
-      "url": "https://jobs.aon.com/jobs/107792?lang=en-us",
-      "source": "Aon UK internships",
-      "first_seen": "2026-10-26",
-      "employee_cap": "over_20k",
-      "region": "UK",
-      "link": {
-        "status": "ok",
-        "http_status": 200,
-        "final_url": "https://jobs.aon.com/jobs/107792?lang=en-us",
-        "checked_at": "2026-12-07T09:09:02Z"
-      }
-    },
-    {
-      "title": "Marketing Placement (Taste The Future)",
-      "company": "Mondel\u0113z International",
-      "location": "Uxbridge, UK",
+      "title": "2027 - Product Marketing Student Placement",
+      "company": "Toyota GB",
+      "location": "Burgh Heath / Epsom, UK",
       "duration": "12 months",
       "start": "2027",
-      "deadline": "mid-December 2026",
+      "deadline": "2026-12-18",
       "function": "Marketing",
-      "why": "12-month Cadbury House brand-marketing internship: IMC, pack/innovation launches, commercial KPIs and \u00a325,000; business/marketing 2:2; assessment centre in Bournville Feb 2027; closes mid-December 2026.",
-      "url": "https://higherin.com/jobs/44496/mondelez/marketing-placement",
-      "source": "Higherin (formerly RateMyPlacement)",
-      "first_seen": "2026-09-21",
+      "why": "12-month product-marketing IP at Toyota/Lexus UK: positioning, pricing and consumer offers; marketing/business degree with a year in industry; from £25,500; closes 18 Dec 2026.",
+      "url": "https://www.jobtrain.co.uk/Toyota/Job/JobDetail?JobId=467",
+      "source": "Toyota GB careers",
+      "first_seen": "2026-11-16",
       "employee_cap": "over_20k",
       "region": "UK",
       "link": {
         "status": "ok",
         "http_status": 200,
-        "final_url": "https://higherin.com/jobs/44496/mondelez/marketing-placement",
-        "checked_at": "2026-12-07T09:09:02Z"
+        "final_url": "https://www.jobtrain.co.uk/Toyota/Job/JobDetail?JobId=467",
+        "checked_at": "2026-12-14T09:06:25Z"
       }
     },
     {
-      "title": "Client Development & Events Intern",
-      "company": "Louis Vuitton (LVMH)",
+      "title": "Procurement Industrial Placement Student",
+      "company": "Haleon",
       "location": "London, UK",
       "duration": "12 months",
-      "start": "unknown (placement-type)",
-      "deadline": "unknown (applications open)",
+      "start": "2027-06-28",
+      "deadline": "2027-01-08",
       "function": "Commercial / GTM",
-      "why": "12-month Louis Vuitton London client-development and events placement: guest lists, event recaps, CRM/merch reporting and boutique logistics; business/events/marketing degree; UK work rights required (no sponsorship).",
-      "url": "https://www.lvmh.com/en/join-us/our-job-offers/LVM34736",
-      "source": "LVMH job offers",
-      "first_seen": "2026-11-30",
+      "why": "NEW 12-month procurement IP at Haleon Bankside from 28 Jun 2027: category strategies, supplier negotiations, spend analysis and cross-functional commercial projects; £30,128; business/supply-chain degrees useful; closes 8 Jan 2027.",
+      "url": "https://careers.haleon.com/careers/job/563705892697071",
+      "source": "Haleon industrial placements",
+      "first_seen": "2026-12-14",
       "employee_cap": "over_20k",
       "region": "UK",
       "link": {
         "status": "ok",
         "http_status": 200,
-        "final_url": "https://www.lvmh.com/en/join-us/our-job-offers/LVM34736",
-        "checked_at": "2026-12-07T09:09:03Z"
+        "final_url": "https://careers.haleon.com/careers/job/563705892697071",
+        "checked_at": "2026-12-14T09:06:26Z"
       }
     },
     {
@@ -1226,7 +1121,7 @@
       "start": "2027",
       "deadline": "unknown (applications open)",
       "function": "Commercial / GTM",
-      "why": "NEW Honda Europe customer-experience IP in Bracknell: dealer-network CX reporting, European events and improvement projects across 17 markets; business/marketing/CX degree.",
+      "why": "Honda Europe customer-experience IP in Bracknell: dealer-network CX reporting, European events and improvement projects across 17 markets; business/marketing/CX degree.",
       "url": "https://jobs.honda.eu/job/Bracknell-Undergraduate-Business-Management-Customer-Experience/1453524333/",
       "source": "Honda Motor Europe undergraduate placements",
       "first_seen": "2026-12-07",
@@ -1236,49 +1131,49 @@
         "status": "ok",
         "http_status": 200,
         "final_url": "https://jobs.honda.eu/job/Bracknell-Undergraduate-Business-Management-Customer-Experience/1453524333/",
-        "checked_at": "2026-12-07T09:09:03Z"
+        "checked_at": "2026-12-14T09:06:26Z"
       }
     },
     {
-      "title": "Commercial Industrial Placement",
-      "company": "Carlsberg Britvic",
-      "location": "Hemel Hempstead, UK",
+      "title": "Marketing Placement (Taste The Future)",
+      "company": "Mondelēz International",
+      "location": "Uxbridge, UK",
       "duration": "12 months",
-      "start": "2027-07-26",
-      "deadline": "2026-12-11",
-      "function": "Commercial / GTM",
-      "why": "12-month FMCG commercial IP from 26 Jul 2027: on-trade/off-trade account teams, retailer plans and performance analysis; business/marketing/economics; \u00a325,000; closes 11 Dec 2026.",
-      "url": "https://careers.carlsberg.com/CarlsbergMarstons/job/Hemel-Hempstead-Commercial-Industrial-Placement/1449099933/",
-      "source": "Carlsberg Britvic careers",
-      "first_seen": "2026-10-26",
+      "start": "2027",
+      "deadline": "mid-December 2026",
+      "function": "Marketing",
+      "why": "12-month Cadbury House brand-marketing internship: IMC, pack/innovation launches, commercial KPIs and £25,000; business/marketing 2:2; assessment centre in Bournville Feb 2027; closes mid-December 2026.",
+      "url": "https://higherin.com/jobs/44496/mondelez/marketing-placement",
+      "source": "Higherin (formerly RateMyPlacement)",
+      "first_seen": "2026-09-21",
       "employee_cap": "over_20k",
       "region": "UK",
       "link": {
         "status": "ok",
         "http_status": 200,
-        "final_url": "https://careers.carlsberg.com/CarlsbergMarstons/job/Hemel-Hempstead-Commercial-Industrial-Placement/1449099933/",
-        "checked_at": "2026-12-07T09:09:04Z"
+        "final_url": "https://higherin.com/jobs/44496/mondelez/marketing-placement",
+        "checked_at": "2026-12-14T09:06:27Z"
       }
     },
     {
-      "title": "E-Commerce Industrial Placement",
-      "company": "Mercedes-AMG PETRONAS F1 Team",
-      "location": "Brackley, UK",
+      "title": "2027 - Press Student Placement",
+      "company": "Toyota GB",
+      "location": "Burgh Heath / Epsom, UK",
       "duration": "12 months",
-      "start": "2027-06",
-      "deadline": "2026-12-08",
-      "function": "Commercial / GTM",
-      "why": "12-month e-commerce IP from late June 2027: website trading, digital merchandising, campaign reporting and fan journeys; closes 23:59 on 8 Dec 2026.",
-      "url": "https://www.mercedesamgf1.com/careers/vacancies/900",
-      "source": "Mercedes-AMG F1 industrial placements",
-      "first_seen": "2026-11-30",
+      "start": "2027",
+      "deadline": "2026-12-18",
+      "function": "Marketing",
+      "why": "12-month press/PR IP at Toyota GB Eco-HQ; marketing/business/comms degree with a year in industry; from £25,500; closes 18 Dec 2026.",
+      "url": "https://www.jobtrain.co.uk/Toyota/Job/JobDetail?JobId=465",
+      "source": "Toyota GB careers",
+      "first_seen": "2026-11-16",
       "employee_cap": "over_20k",
       "region": "UK",
       "link": {
         "status": "ok",
         "http_status": 200,
-        "final_url": "https://www.mercedesamgf1.com/careers/vacancies/900",
-        "checked_at": "2026-12-07T09:09:04Z"
+        "final_url": "https://www.jobtrain.co.uk/Toyota/Job/JobDetail?JobId=465",
+        "checked_at": "2026-12-14T09:06:27Z"
       }
     },
     {
@@ -1289,7 +1184,7 @@
       "start": "2027",
       "deadline": "unknown (applications open)",
       "function": "Commercial / GTM",
-      "why": "NEW Honda Europe distributor-BD IP in Bracknell: European sales reporting, stock/export operations, competitor price monitoring and distributor events; international business/economics/finance degree.",
+      "why": "Honda Europe distributor-BD IP in Bracknell: European sales reporting, stock/export operations, competitor price monitoring and distributor events; international business/economics/finance degree.",
       "url": "https://jobs.honda.eu/job/Bracknell-Undergraduate-Distributor-Business-Development-Management/1453525233/",
       "source": "Honda Motor Europe undergraduate placements",
       "first_seen": "2026-12-07",
@@ -1299,28 +1194,28 @@
         "status": "ok",
         "http_status": 200,
         "final_url": "https://jobs.honda.eu/job/Bracknell-Undergraduate-Distributor-Business-Development-Management/1453525233/",
-        "checked_at": "2026-12-07T09:09:04Z"
+        "checked_at": "2026-12-14T09:06:28Z"
       }
     },
     {
-      "title": "Commercial Job Site Solutions - 12 Month Placement Scheme",
-      "company": "Caterpillar",
-      "location": "Solihull, UK",
+      "title": "2027 - Business Student Placement",
+      "company": "Toyota GB",
+      "location": "Burgh Heath / Epsom, UK",
       "duration": "12 months",
-      "start": "2027-07-05",
-      "deadline": "2027-01-04",
+      "start": "2027",
+      "deadline": "2026-12-18",
       "function": "Commercial / GTM",
-      "why": "NEW 12-month EMEA commercial IP from 5 Jul 2027: sales/marketing plans, proposals, Salesforce pipeline and dealer meetings; penultimate year, 2:2 in marketing/finance/economics/IT/engineering; \u00a326,000; closes 4 Jan 2027.",
-      "url": "https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Commercial-Job-Site-Solutions---12-Month-Placement-Scheme_R0000407658-1",
-      "source": "Caterpillar UK placements",
-      "first_seen": "2026-12-07",
+      "why": "12-month business IP at Toyota GB Eco-HQ; marketing/business degree with a year in industry; from £25,500; closes 18 Dec 2026.",
+      "url": "https://www.jobtrain.co.uk/Toyota/Job/JobDetail?JobId=469",
+      "source": "Toyota GB careers",
+      "first_seen": "2026-11-16",
       "employee_cap": "over_20k",
       "region": "UK",
       "link": {
         "status": "ok",
         "http_status": 200,
-        "final_url": "https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Commercial-Job-Site-Solutions---12-Month-Placement-Scheme_R0000407658-1",
-        "checked_at": "2026-12-07T09:09:05Z"
+        "final_url": "https://www.jobtrain.co.uk/Toyota/Job/JobDetail?JobId=469",
+        "checked_at": "2026-12-14T09:06:29Z"
       }
     },
     {
@@ -1331,7 +1226,7 @@
       "start": "2027-07-01",
       "deadline": "2026-12-19",
       "function": "Finance",
-      "why": "NEW 13-month UKI sales-finance IP from 1 Jul 2027: GreenLake forecasting, vendor rebates and exec reporting packs; second-year undergrad on track for a 2:1; closes 19 Dec 2026. HPE well over 20,000 people.",
+      "why": "13-month UKI sales-finance IP from 1 Jul 2027: GreenLake forecasting, vendor rebates and exec reporting packs; second-year undergrad on track for a 2:1; closes 19 Dec 2026. HPE well over 20,000 people.",
       "url": "https://higherin.com/jobs/47256/hewlett-packard-enterprise/finance-strategy-planning-placement-2027",
       "source": "Higherin (formerly RateMyPlacement)",
       "first_seen": "2026-12-07",
@@ -1341,7 +1236,70 @@
         "status": "ok",
         "http_status": 200,
         "final_url": "https://higherin.com/jobs/47256/hewlett-packard-enterprise/finance-strategy-planning-placement-2027",
-        "checked_at": "2026-12-07T09:09:05Z"
+        "checked_at": "2026-12-14T09:06:30Z"
+      }
+    },
+    {
+      "title": "Stage – Assistant.e Chef.fe de Projet Joaillerie (July 2027)",
+      "company": "Louis Vuitton (LVMH)",
+      "location": "Paris, France",
+      "duration": "6 months",
+      "start": "2027-07-01",
+      "deadline": "unknown (applications open)",
+      "function": "Marketing",
+      "why": "NEW 6-month Louis Vuitton jewellery project-assistant stage from 1 Jul 2027: LV.com launches, product copy, shootings and competitive studies in Paris. LVMH group well over 20,000 people.",
+      "url": "https://www.lvmh.com/en/join-us/our-job-offers/LVM34744",
+      "source": "LVMH job offers",
+      "first_seen": "2026-12-14",
+      "employee_cap": "over_20k",
+      "region": "International",
+      "link": {
+        "status": "ok",
+        "http_status": 200,
+        "final_url": "https://www.lvmh.com/en/join-us/our-job-offers/LVM34744",
+        "checked_at": "2026-12-14T09:06:30Z"
+      }
+    },
+    {
+      "title": "Brand Manager Assistant – Stage Mai 2027",
+      "company": "Moët Hennessy (LVMH)",
+      "location": "Paris, France",
+      "duration": "6 months",
+      "start": "2027-05-03",
+      "deadline": "unknown (applications open)",
+      "function": "Marketing",
+      "why": "NEW 6-month Moët Hennessy Travel Retail brand-manager assistant stage from 3 May 2027: 360° activations, launch materials and regional rollouts across APAC, EMEA and Americas.",
+      "url": "https://www.lvmh.com/en/join-us/our-job-offers/MHTR00063",
+      "source": "LVMH job offers",
+      "first_seen": "2026-12-14",
+      "employee_cap": "over_20k",
+      "region": "International",
+      "link": {
+        "status": "ok",
+        "http_status": 200,
+        "final_url": "https://www.lvmh.com/en/join-us/our-job-offers/MHTR00063",
+        "checked_at": "2026-12-14T09:06:31Z"
+      }
+    },
+    {
+      "title": "Placement, Client Service, 2027",
+      "company": "AlphaSights",
+      "location": "London, UK",
+      "duration": "12 months",
+      "start": "2027-09",
+      "deadline": "2027-01-31",
+      "function": "Commercial / GTM",
+      "why": "12-month client-service IP from September 2027: expert networks for investors and strategy teams; 2:1, graduate 2029; £30,000–35,000; closes 31 Jan 2027. AlphaSights ~3,600 people.",
+      "url": "https://higherin.com/jobs/43651/alphasights/client-service-placement-2027",
+      "source": "Higherin (formerly RateMyPlacement)",
+      "first_seen": "2026-11-23",
+      "employee_cap": "under_20k",
+      "region": "UK",
+      "link": {
+        "status": "ok",
+        "http_status": 200,
+        "final_url": "https://higherin.com/jobs/43651/alphasights/client-service-placement-2027",
+        "checked_at": "2026-12-14T09:06:31Z"
       }
     }
   ]
