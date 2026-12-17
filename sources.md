@@ -86,6 +86,15 @@ Access:
 | Henkel UK Future Ready placements | https://www.henkel.co.uk/careers/find-your-job-apply/2279496-2279496 | UK | Public | Official Henkel UK Future Ready 12-month 2027/28 placement year in Hemel Hempstead (marketing live; graphic design & digital content also listed) |
 | Haleon Consumer Relations industrial placement | https://careers.haleon.com/careers/job/563705892697072 | UK | Public | Official Haleon 12-month 2027 Consumer Relations industrial placement in London Bankside (starts 28 Jun 2027; closes 8 Jan 2027) |
 | MBDA commercial placements | https://higherin.com/jobs/44792/mbda/commercial-placement-2027 | UK | Public | Higherin listing for MBDA’s 12-month 2027 commercial sandwich placement in Stevenage (closes 4 Jan 2027; ~15,000 people) |
+| Internships.com New York | https://www.internships.com/browse/new-york | USA / NYC | Public | NYC internship aggregator; keep only 6–12 month / year-round roles (most ads are ~10-week summers) |
+| Indeed 6-month internships NYC | https://www.indeed.com/jobs?q=6+month+internship&l=New+York%2C+NY | USA / NYC | Public | Public search for off-cycle internships in New York; bots often 403 — use web search if blocked |
+| LinkedIn 6-month internships NYC | https://www.linkedin.com/jobs/search/?keywords=6%20month%20internship&location=New%20York%2C%20New%20York | USA / NYC | Public | Public LinkedIn search; drop Summer Analyst and roles that require existing US work authorisation unless J-1 is possible |
+| Built In NYC internships | https://www.builtinnyc.com/jobs/internships | USA / NYC | Public | NYC tech/data intern board; keep 6–12 month roles only. Deeper pages often 403 to bots |
+| Inside LVMH student jobs | https://www.insidelvmh.com/job-search/students | USA+intl | Public | LVMH Maisons student internships including New York; filter duration ≥6 months |
+| CIEE Internship USA search | https://www.ciee.org/in-the-usa/research-training/intern-professional-training/internships | USA | Public | Pre-vetted US internships with J-1 intern sponsorship for students outside the US (up to 12 months) |
+| CIEE UK Intern USA | https://www.ciee.co.uk/intern-usa | USA | Public | UK-facing J-1 intern programme (eligibility, fees, placement support) for Bath students |
+| Cultural Vistas J-1 intern | https://culturalvistas.org/our-programs/j1services/j1-visa-sponsorship-intern-trainee | USA | Public | J-1 intern visa sponsor (up to 12 months); Maya still needs a US host offer |
+| Cohort intern programmes | https://www.cohortcareers.com/freshman-sophomore-programs | USA | Public | Aggregator of US undergrad intern programmes, including some 6-month NYC roles |
 
 ## Company career pages
 

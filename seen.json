@@ -1251,6 +1251,42 @@
     "https://higherin.com/jobs/44792/mbda/commercial-placement-2027": {
       "first_seen": "2026-12-14",
       "kind": "offer"
+    },
+    "https://www.internships.com/browse/new-york": {
+      "first_seen": "2026-12-17",
+      "kind": "source"
+    },
+    "https://www.indeed.com/jobs?q=6+month+internship&l=New+York%2C+NY": {
+      "first_seen": "2026-12-17",
+      "kind": "source"
+    },
+    "https://www.linkedin.com/jobs/search/?keywords=6%20month%20internship&location=New%20York%2C%20New%20York": {
+      "first_seen": "2026-12-17",
+      "kind": "source"
+    },
+    "https://www.builtinnyc.com/jobs/internships": {
+      "first_seen": "2026-12-17",
+      "kind": "source"
+    },
+    "https://www.insidelvmh.com/job-search/students": {
+      "first_seen": "2026-12-17",
+      "kind": "source"
+    },
+    "https://www.ciee.org/in-the-usa/research-training/intern-professional-training/internships": {
+      "first_seen": "2026-12-17",
+      "kind": "source"
+    },
+    "https://www.ciee.co.uk/intern-usa": {
+      "first_seen": "2026-12-17",
+      "kind": "source"
+    },
+    "https://culturalvistas.org/our-programs/j1services/j1-visa-sponsorship-intern-trainee": {
+      "first_seen": "2026-12-17",
+      "kind": "source"
+    },
+    "https://www.cohortcareers.com/freshman-sophomore-programs": {
+      "first_seen": "2026-12-17",
+      "kind": "source"
     }
   }
 }
